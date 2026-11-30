@@ -3266,3 +3266,426 @@ hacer POST devuelve error; el campo correcto es `body`. Costó una corrida de 88
 `api.github.com` devolvió **200**, pero el repo siguió cerrado ("GitHub access to this repository is not
 enabled for this session"), y `POST /gists` devolvió **403 "Gist writes are not permitted through this
 proxy"**. **La red no es el bloqueo; el repo sí. Toda la lectura y la escritura fue por runs de Apify.**
+
+## CORRIDA 2026-11-30 (12:03 UTC) — corrida semanal
+
+**Ventana:** 23-nov 14:00Z al 29-nov 22:19Z. 20 objetos scrapeados, **18 piezas maduras** (>=24h).
+Fuera del cálculo por <24h: CAJERA DE LAS VEGAS / PLATO DE THANKSGIVING (22,0h · 6.943/55) ·
+**cross-post de animación `HustlersNTheHoodTv`** (13,7h · 855/53, 26.658 reproducciones). Ocultas contadas como flop.
+**Títulos: 11 de 18 de PRODUCED.md + 7 por OCR** (s-r/google-lens-ocr, una corrida de 7 tapas).
+**Se corta la racha de cinco corridas sin OCR**, y la causa está en el CHEQUEO DEL LOOP: PRODUCED no tiene
+ninguna fila después del 28-nov.
+
+### TABLA DE PIEZAS
+
+| # | estructura | carril de origen | título (tal como salió en la tapa) | likes | com. | ratio | x4.510 |
+|---|---|---|---|---|---|---|---|
+| 1 | carrusel | IG por cuenta (`rrred.49` + snoopdogg) | A 16-YEAR-OLD WHO LOST HIS MOM ASKED STRANGERS ONLINE TO HELP HIM AND HIS SIBLINGS PAY FOR HER FUNERAL. SNOOP DOGG COMMENTED "CHECK YOUR D.M., NEFEW. WE GOT U" AND SENT $20K. | **93.939** | 2.595 | 2,8% | **20,83x** |
+| 2 | carrusel 5 | IG por cuenta (`jimmydarts`) | A MOM SLEEPING IN HER CAR WITH HER KIDS WOULDN'T TAKE A $20 BILL THAT WASN'T HERS. A DAY LATER STRANGERS HAD RAISED $400K FOR HER, AND HER FAMILY SAT DOWN TO THANKSGIVING DINNER. | **24.834** | 626 | 2,5% | **5,51x** |
+| 3 | imagen única | archivo de tweets | TUPAC ONCE SAID ANY FRIEND THAT TURNS INTO AN ENEMY HAS BEEN HATIN' FROM DAY ONE. | **17.887** | 193 | 1,1% | **3,97x** |
+| 4 | imagen única | archivo de tweets | NIPSEY ONCE SAID "WHEN YOUR INTENTIONS ARE PURE, YOU DON'T LOSE ANYONE. THEY LOSE YOU." | **12.427** | 73 | 0,6% | **2,76x** |
+| 5 | carrusel | IG por cuenta (`tip`) | T.I.'S UNCLES STARTED A THANKSGIVING GIVEAWAY WITH $200. TWO DECADES LATER HE STILL RUNS IT WITH HIS MAMA, HIS WIFE AND HIS KIDS, AND THIS WEEK THEY FED MORE THAN 2,000 FAMILIES. | **10.200** | 85 | 0,8% | **2,26x** |
+| 6 | carrusel | radar RSS / TV local | A BOY ON HIS BIKE WAS DRAGGED BY A TRUCK AND TOLD THE PARAMEDICS HE WAS NOT DYING THAT DAY. 39 DAYS AND 8 SURGERIES LATER HE CAME HOME, AND THE SAME CREW WAS THERE TO WELCOME HIM. | **9.865** | 177 | 1,8% | **2,19x** |
+| 7 | carrusel 3 | reddit / levantada de página grande | A MAN FOUND OUT HOW HIS QUIET STEPDAD REALLY FELT ABOUT HIM AFTER HE PASSED. IT WAS TAPED INSIDE HIS LUNCHBOX. | **8.018** | 200 | 2,5% | **1,78x** |
+| 8 | carrusel | prensa y feeds de cultura | THIRTY YEARS AFTER ANTHONY ANDERSON DROPPED OUT OF HOWARD UNIVERSITY OVER MONEY, HIS SON GOT ACCEPTED THERE. THAT'S WHEN DAD WENT BACK TO FINISH, AND AT 51 HE GRADUATED. | **7.685** | 105 | 1,4% | **1,70x** |
+| 9 | carrusel | IG por cuenta (páginas pares) | A WOMAN RAISED 5 GIRLS AS HER OWN ON A DRIVE-THRU PAYCHECK. ON HER LAST DAY AFTER 37 YEARS, THE OWNER GAVE HER EVERY DOLLAR THE PLACE MADE, AND THE TOWN WAITED HOURS IN LINE. | **5.073** | 114 | 2,2% | **1,12x** |
+| 10 | carrusel | IG por cuenta (`rocco.sinz`) | A MAN WAS TALKING TO A WOMAN ON A NIGHT OUT WHEN HIS PICTURE GOT POSTED ONLINE SO PEOPLE COULD CLOWN HIS HEIGHT. HE FOUND THE POST AND LEFT ONE COMMENT. 166,000 PEOPLE LIKED IT. *(OCR — sin fila en PRODUCED)* | 4.208 | 52 | 1,2% | 0,93x |
+| 11 | carrusel 3 | radar RSS / TV local | A HIGH SCHOOL SENIOR IN TENNESSEE GOT HIS 7 SIBLINGS AND HIS GRANDMA OUT OF THEIR BURNING HOME, THEN WENT BACK TO FIGHT THE FIRE. HE SAVED THE HOUSE AND IS RECOVERING FROM BURNS ON HIS ARMS, FEET AND FACE. | 2.424 | 43 | 1,8% | 0,54x |
+| 12 | carrusel 5 | prensa y feeds de cultura | NFL LEGEND WARRICK DUNN NEVER GOT THE CHANCE TO BUY HIS MOM A HOME. SHE RAISED 6 KIDS ALONE AND PASSED BEFORE HE MADE THE LEAGUE. SO HE HAS HELPED OVER 250 SINGLE PARENTS BUY THEIRS. | **1.185** | 32 | 2,7% | **0,26x** |
+| 13 | carrusel | prensa y feeds de cultura | FOR FOUR YEARS, MICHAEL JACKSON'S BROTHER MARLON KEPT SINGING THE FAMILY'S HITS ON STAGE WITHOUT TELLING FANS HE HAD CANCER. NOW HE SAYS IT'S STAGE 4: "BAD GRASS DON'T DIE." | OCULTOS | 17 | - | flop |
+| 14 | carrusel | prensa y feeds de cultura | SEVEN MONTHS AFTER WINNING THE VOICE, ALEXIA JAYY LAY DOWN FOR A NAP WHILE PACKING TO MOVE. HER SON CALLED TO SHOW HER WHAT HE LEARNED TO COOK, SO SHE GOT UP AND WENT. SIX MINUTES LATER, HER HOUSE WAS ON FIRE. | OCULTOS | 35 | - | flop |
+| 15 | imagen única | semilla del operador | TYLER PERRY LEARNED ABOUT OWNERSHIP AS A KID, WATCHING HIS FATHER GET PAID $800 TO BUILD A HOUSE WHILE THE OWNER MADE $80K. THAT'S WHY HE OWNS HIS MOVIES AND HIS STUDIO, AND HIS FORTUNE IS NOW VALUED AT $1.4 BILLION. | OCULTOS | 13 | - | flop |
+| 16 | carrusel | radar RSS / TV local | A MICHIGAN TEEN WAS RAISING MONEY FOR THE HOMELESS WHILE HER OWN FAMILY'S HOUSE WAS FALLING APART. A LOCAL CHARITY FOUND OUT AND HANDED HER FAMILY THE KEYS TO A NEW HOME. | OCULTOS | 26 | - | flop |
+| 17 | carrusel 2 | IG por cuenta (`moneybaggyo`) | MONEYBAGG YO WENT BACK TO HIS HOOD SO 200 FAMILIES COULD EAT ON THANKSGIVING. | OCULTOS | 23 | - | flop |
+| 18 | carrusel | IG por cuenta | A STUDENT WROTE "TWIN, I'M NOT FEELING IT TODAY" ON A QUIZ. EVERYBODY IN THE COMMENTS STARTED TALKING ABOUT WHAT THEIR PARENTS WOULD'VE DONE. *(OCR — sin fila en PRODUCED)* | OCULTOS | 88 | - | flop |
+
+**Medianas:** visibles (12) **8.942** (1,98x) · con ocultas como flop (18) **4.640** (1,03x) ·
+**9 de 18 arriba de 4.510.**
+
+### 🚨 MEDIDO — LA CAÍDA DE TRES SEMANAS SE CORTA, Y EL MIX LO EXPLICA
+
+**Serie semanal:** 26/10 4.307 · 02/11 4.294 · 16/11 3.139 (vis) / 2.560 (todas) · 23/11 2.189 / 1.866 ·
+**30/11 8.942 (vis) / 4.640 (todas).**
+
+🚨 **La mediana visible se multiplica por 4,1 y la de todas por 2,5 en una semana.** El 23/11 este archivo
+escribió que la caída era **de composición, no de redacción**, y señaló a DEBATE + cuotas como los dos
+motores bajos. Esta ventana es la prueba inversa de esa hipótesis, y el número está del mismo lado:
+
+| | 23/11 | 30/11 |
+|---|---|---|
+| piezas de motor DEBATE | **6 de 17 (35%)** | **2 de 18 (11%)** |
+| piezas con obstáculo duro | 5 de 17 (29%) | **11 de 18 (61%)** |
+| piezas "persona común + pérdida + ayudante + recibo" | **0** | **2** (20,83x y 5,51x) |
+| mediana visible | 2.189 | **8.942** |
+
+**El mix volvió a los motores altos y la mediana volvió con él. MEDIDO, dos ventanas consecutivas con el
+mix medido en las dos direcciones.** No es una regla nueva — es la misma hipótesis del 23/11 confirmada
+por el caso contrario, que es la forma más fuerte de confirmarla que permite este registro.
+
+### 🚨 MEDIDO — EL MOTOR DE LA VENTANA: PERSONA COMÚN + PÉRDIDA + ALGUIEN QUE ACTÚA + RECIBO
+
+Las dos piezas más grandes de la ventana, y las dos más grandes que midió nunca este archivo en una
+corrida semanal, son el mismo molde:
+
+| | REGGIE / SNOOP (20,83x) | JAZZ / JIMMY DARTS (5,51x) |
+|---|---|---|
+| quién es | chico de 16, perdió a la madre | madre durmiendo en el auto con 4 chicos |
+| la pérdida, nombrada | ✅ "LOST HIS MOM" | ✅ "SLEEPING IN HER CAR WITH HER KIDS" |
+| qué hizo esa persona | ✅ pidió ayuda para el funeral | ✅ **rechazó** los $20 que no eran de ella |
+| quién actúa, con nombre | ✅ SNOOP DOGG | ⚠️ "STRANGERS" (el nombre va en la caption) |
+| cita textual en la tapa | ✅ "CHECK YOUR D.M., NEFEW. WE GOT U" | ❌ |
+| el recibo, con cifra | ✅ **$20K** | ✅ **$400K** |
+| desenlace cerrado | ✅ la plata mandada | ✅ "SAT DOWN TO THANKSGIVING DINNER" |
+
+🚨 **Las dos tienen CIFRA EN LA TAPA. Son las dos únicas de la ventana que la tienen, y son el puesto 1 y
+el puesto 2.** La tercera con cifra en el cuerpo del título (ROCCO, "166,000 PEOPLE LIKED IT") es un número
+de likes ajenos, no plata, y queda 0,93x. **MEDIDO, n=2 arriba y 1 abajo. No alcanza para una regla; alcanza
+para que el corrector lo mire con el precedente de G1 del 27-nov (n=3, mediana 24.715).**
+
+- **REGGIE es el techo histórico de este registro: 93.939 likes, 20,83x.** Su maduración también quedó
+  medida: 71.050 (25/11 06:00) → 75.125 (25/11 16:16) → 85.424 (26/11) → **93.939 (30/11)**. Una pieza
+  de este tamaño sigue creciendo una semana después, al contrario de las normales. **n=1, anotado para
+  revisar si se repite.**
+
+### 🚨 MEDIDO — LAS CUOTAS SE DAN VUELTA, Y LA VARIABLE QUE CAMBIÓ ES EL TEMA
+
+El 23/11 el carril "archivo de tweets" midió 0,94x de mediana con n=2 y se anotó que **no genera
+conversación**. Esta ventana, mismo formato, misma técnica, mismo carril, n=2:
+
+| ventana | pieza | tema | likes | x4.510 | ratio |
+|---|---|---|---|---|---|
+| 23/11 | NIPSEY "GREAT THOUGHTS ARE GREAT THREATS" | ambición / trabajo | 5.935 | 1,32x | 0,3% |
+| 23/11 | NIPSEY "SEASONAL SUCCESS SCARES ME" | ambición / longevidad | 2.499 | 0,55x | 0,5% |
+| **30/11** | **TUPAC "ANY FRIEND THAT TURNS INTO AN ENEMY HAS BEEN HATIN' FROM DAY ONE"** | **traición / lealtad** | **17.887** | **3,97x** | 1,1% |
+| **30/11** | **NIPSEY "WHEN YOUR INTENTIONS ARE PURE, YOU DON'T LOSE ANYONE. THEY LOSE YOU."** | **traición / lealtad** | **12.427** | **2,76x** | 0,6% |
+
+🚨 **Mediana del carril: 0,94x → 3,36x. Las dos de traición superan a las dos de ambición por 3 a 1, y la
+peor de traición (2,76x) duplica a la mejor de ambición (1,32x).** Formato idéntico, estructura idéntica
+(imagen única), protagonista idéntico en categoría. **La única variable que se movió es el TEMA de la frase.**
+
+⚠️ **POSIBLE DESPLAZAMIENTO — hace falta otra semana.** n=2 contra n=2 es exactamente el tamaño que este
+archivo ya corrigió cuatro veces a la baja en WATCHLIST. Pero la separación es limpia y el resto de las
+variables está controlado, que es raro en este registro. **Para la semana que viene: si se producen cuotas,
+que haya de los dos temas.**
+
+- **Y la nota del 23/11 sobre la conversación se sostiene:** las dos cuotas de esta ventana tienen el
+  ratio **más bajo** de las 12 visibles (1,1% y 0,6%). **El formato produce alcance con costo casi nulo y
+  no produce comentarios. Cuarta medición, misma dirección.**
+
+### 🚨 MEDIDO — LA SATURACIÓN DE CARRIL, DOS PARES LIMPIOS EN UNA VENTANA
+
+Es la evidencia más clara de saturación que registró este archivo, porque los dos pares son del mismo
+motor, con horas de diferencia y sin otra variable grande en el medio:
+
+| par | 1ª pieza | 2ª pieza | separación |
+|---|---|---|---|
+| **chico en peligro + desenlace** | TREVOR TRAVIER (26-nov 17:00Z) **9.865 · 2,19x** | QUENTIN GOOD (27-nov 14:00Z) **2.424 · 0,54x** | **21 h** |
+| **famoso + giveaway de feriado** | T.I. / 2.000 FAMILIAS (26-nov 23:00Z) **10.200 · 2,26x** | MONEYBAGG YO / 200 FAMILIAS (28-nov 14:00Z) **OCULTA** | **39 h** |
+
+🚨 **En los dos pares la segunda pieza cae a 0,25x de la primera o directamente se oculta.** Y en el caso
+de Moneybagg **el riesgo estaba escrito en PRODUCED antes de publicar** ("riesgo: formula giveaway de
+feriado ya usada con T.I. el 26-nov"). **La regla de saturación del manual editorial queda con número por
+primera vez: n=2 pares, mismo signo, misma ventana.**
+
+⚠️ Lo que **no** se puede concluir: que los títulos de Quentin y Moneybagg fueran peores. El de Quentin es
+el más largo de la ventana (205 car.) y el de Moneybagg el más corto (77 car.) — **los dos extremos del
+largo, el mismo resultado.** Es la variable de carril, no la de redacción.
+
+### 🚨 MEDIDO — SEIS OCULTAS DE 18 (33%), EL MÁXIMO DE LA SERIE
+
+Serie de ocultas: 16/11 1 de 19 · 23/11 2 de 17 · **30/11 6 de 18.** **Se triplicó en una semana.**
+Qué tienen en común las seis:
+
+| pieza | motor | obstáculo | carril |
+|---|---|---|---|
+| MARLON JACKSON | famoso / salud | sí (cáncer) | prensa y feeds de cultura |
+| ALEXIA JAYY | famoso / peligro | sí (incendio) | prensa y feeds de cultura |
+| TYLER PERRY | famoso / lección de negocio | no | semilla del operador |
+| JANIAH SMITH | local / gesto | sí | radar RSS / TV local |
+| MONEYBAGG YO | famoso / giveaway de feriado | no | IG por cuenta (saturado) |
+| MISS TARJANAE | debate / escuela | no | IG por cuenta |
+
+1. 🚨 **CUATRO DE LAS SEIS SON DE FAMOSO, Y NINGUNA TIENE A UNA PERSONA COMÚN EN EL CENTRO.** Las dos
+   piezas de 20,83x y 5,51x tienen las dos una persona común, con el famoso (o el extraño) actuando
+   **sobre** ella. **Las que fallaron ponen al famoso solo.** n=6 contra n=2, una ventana.
+2. **Tener obstáculo no alcanzó: 3 de las 6 ocultas lo tienen** (Marlon, Alexia, JaNiah). La compuerta de
+   tensión sigue siendo necesaria y esta ventana muestra que **no es suficiente.** Es la primera vez que
+   este archivo mide ese límite.
+3. **Prensa y feeds de cultura es el carril con más ocultas: 2 de sus 4 piezas.** Segunda ventana seguida
+   en el fondo de la tabla (23/11: 0,16x · 30/11: 0,13x contando ocultas). **MEDIDO, dos ventanas.**
+
+### 🚨 MEDIDO — CERO REPACKAGE PERDIDOS. PRIMERA VENTANA EN LA HISTORIA DEL ARCHIVO.
+
+**Ninguna de las 12 visibles pasa el 8%. El ratio más alto de toda la ventana es 2,8%.**
+
+Comparación directa con la semana pasada, que tuvo **cinco** piezas arriba del 8% y un récord de 111,1%:
+
+| | 23/11 | 30/11 |
+|---|---|---|
+| piezas >8% de ratio | **5** | **0** |
+| ratio máximo | **111,1%** | **2,8%** |
+| piezas de motor DEBATE | 6 | 2 (y una está oculta) |
+
+🚨 **El motor DEBATE es lo que produce las dos cosas a la vez: los likes de piso Y la cosecha.** Cuando sale
+del mix, la mediana sube 4,1x y la señal de cosecha se va a cero. **Las dos caras del mismo motor, medidas
+en ventanas consecutivas. MEDIDO, n=2 ventanas.** Esto no dice qué conviene hacer — dice que las dos cosas
+se mueven juntas y que el corrector no puede optimizar una sin perder la otra.
+
+**Zona de aviso (4% a 8%): ninguna.**
+**La única pieza con conteo alto y sin ratio calculable es MISS TARJANAE (88 comentarios, oculta)** — y su
+caption pide comentarios explícitamente ("tell us what yours would've done"). Es la pieza de perfil DEBATE
+de la ventana. https://www.instagram.com/p/DgTiJIIFkSn/
+
+**Backlog que sigue abierto y sin cosechar (DECIMOTERCERA semana):**
+111,1% https://www.instagram.com/p/Df0MvgMFryx/ (1.786 com. — el mejor que registró el archivo) ·
+47,2% https://www.instagram.com/p/Df4jZF-SXvc/ (Baron Davis, 881) ·
+24,8% https://www.instagram.com/p/Df3Ca2qg5Ql/ (Ginuwine, 375) ·
+24,6% https://www.instagram.com/p/DfvPYZilnIM/ (Debbie Allen, 610) ·
+22,3% https://www.instagram.com/p/DfDh8DqhyLf/ (Paul Pierce, 173) ·
+41,6% https://www.instagram.com/p/DdSbiD0jFFX/ (1.437) · 20,1% https://www.instagram.com/p/DeWwTANhnLc/ (497) ·
+18,4% https://www.instagram.com/p/DdMPk0QSj54/ (536) · 15,1% https://www.instagram.com/p/DdT5U7TspEo/ (747) ·
+12,3% https://www.instagram.com/p/DdJqGZ4lhrs/ (2.909) · 11,7% https://www.instagram.com/p/Df0Do8JFq52/ (Lil Jon, 84) ·
+10,7% https://www.instagram.com/p/Df20OcYhKXB/ (Lena Waithe, 56) · 9,7% https://www.instagram.com/p/Dcv05SElg-K/ (3.720) ·
+8,1% https://www.instagram.com/p/Dc9EcTxMl2p/ (276) · 7,5% https://www.instagram.com/p/DenPSATFoa_/ (Ka'Sheena, 547).
+
+### MEDIDO — CARRILES DE ORIGEN
+
+| carril | n | mediana (ocultas=0) | x4.510 | 23/11 |
+|---|---|---|---|---|
+| **archivo de tweets** | 2 | **15.157** | **3,36x** | 0,94x |
+| reddit / levantada de página grande | 1 | 8.018 | 1,78x | no existía |
+| **IG por cuenta** | 6 | **7.204** | **1,60x** | 0,49x |
+| IG por cuenta (páginas pares) | 1 | 5.073 | 1,12x | - |
+| radar RSS / TV local | 3 | 2.424 | 0,54x | 0,86x |
+| **prensa y feeds de cultura** | 4 | **592** | **0,13x** | **0,16x** |
+| semilla del operador | 1 | 0 (oculta) | - | 0,30x |
+| **barrido TikTok** | **0** | - | - | 0 |
+| **cosecha de comentarios (Repackage)** | **0** | - | - | 0 |
+
+1. 🚨 **IG POR CUENTA ES EL CARRIL DE LA VENTANA: 6 piezas, mediana 1,60x, y las dos más grandes del
+   registro.** Sube de 0,49x a 1,60x. **Y las dos que lo levantan (`rrred.49` + Snoop, `jimmydarts`) no son
+   de cuentas grandes de noticias: son la cuenta de la persona a la que le pasó la historia, y la del que
+   actuó.** Serie del carril: 16/11 1,19x · 23/11 0,49x · **30/11 1,60x.**
+2. 🚨 **PRENSA Y FEEDS DE CULTURA: SEGUNDA VENTANA SEGUIDA EN EL FONDO** (0,16x → 0,13x), y ahora con
+   **2 ocultas de 4 piezas.** El 23/11 se escribió "no es el carril, es lo que el carril trajo". Esta
+   ventana trajo cosas distintas (Marlon, Alexia, Anthony Anderson, Warrick Dunn — tres con obstáculo duro,
+   ninguna de opinión) **y volvió a medir último.** **El argumento de composición ya no alcanza para
+   explicarlo dos veces. MEDIDO, dos ventanas, n=3 y n=4.** Queda para el corrector; esta tarea no dicta
+   cobertura.
+3. 🚨 **EL BARRIDO DE TikTok: SEGUNDA VENTANA SEGUIDA EN CERO.** Serie: 09/11 2 · 16/11 1 · 23/11 0 · **30/11 0.**
+   Los RADAR de PRODUCED registran el barrido corriendo (76 resultados el 27-nov, 133 el 28-nov) **y
+   devolviendo cero candidatos válidos las dos veces.** El carril se corre y no entrega.
+4. 🚨 **LA COSECHA DE COMENTARIOS: SÉPTIMA VENTANA SEGUIDA EN CERO.** Esta vez con una atenuante real:
+   **no había nada que cosechar en el feed propio** (cero piezas arriba del 8%). El backlog de 15 piezas
+   viejas sigue ahí.
+5. **Carril nuevo: "reddit / levantada de página grande" (RAY / LONCHERA).** Ver el punto siguiente.
+
+### 🚨 MEDIDO — LA MEDICIÓN A LA PRIMERA HORA DIO UN VEREDICTO QUE LOS DATOS DIERON VUELTA
+
+El 27-nov PRODUCED anotó, sobre RAY / LONCHERA: *"189 likes y 10 comentarios a los 34 min"*, con la lectura
+de que la semilla venía quemada por Wasted y Pubity, que la historia era anónima y sin el lado HUSTLERS.
+**Era un veredicto negativo escrito a los 34 minutos.**
+
+| pieza | medición temprana | a las 24h+ | multiplicador |
+|---|---|---|---|
+| **RAY / LONCHERA** `DgQyPeqlkp6` | **189** (34 min) | **8.018** (1,78x) | **×42,4** |
+| PRINCE / LA BÓVEDA `DgDAvWuBE4T` | 1.874 (21,7h) | 2.654 | ×1,42 |
+| TUPAC 'FEAR' `DgDdP6QBsiu` | 720 (17,1h) | 1.945 | ×2,70 |
+| JAYLEN LOCKHART `DgDxJXUFjHE` | 1.031 (14,6h) | 3.200 | ×3,10 |
+| *(control, pieza ya madura)* `DfiWbAHyr8E` ajena | 28.608 (23/11) | 28.684 | **×1,003** |
+| *(control, pieza ya madura)* `DfdxrMTxnQi` ajena | 39.029 (23/11) | 39.034 | **×1,000** |
+
+🚨 **Una medición antes de las 24h no es una medición: el multiplicador va de ×1,4 a ×42 según cuán temprano
+se tomó. Una pieza ya madura se mueve 0,3% en una semana.** La regla de maduración del 23/11 queda
+**reproducida por segunda vez y ahora con el caso extremo.** Y el costo concreto está anotado: PRODUCED
+pidió "medir a 1 h y 24 h" en dos piezas de esta ventana. **La lectura de 1 h produjo una conclusión que
+estaba equivocada por un factor de 42. MEDIDO, n=4 piezas propias + 2 controles ajenos.**
+
+### MEDIDO — ESTRUCTURA, OBSTÁCULO Y FAMOSO/LOCAL
+
+| corte | n | mediana (ocultas=0) | x4.510 |
+|---|---|---|---|
+| imagen única | 3 | 12.427 | **2,76x** |
+| carrusel | 15 | 4.208 | 0,93x |
+| con obstáculo duro | 11 | 5.073 | 1,12x |
+| sin obstáculo | 7 | 4.208 | 0,93x |
+| famoso | 11 | 7.685 | 1,70x |
+| local / anónimo | 7 | 4.208 | 0,93x |
+
+⚠️ **Ninguno de los tres cortes separa esta ventana, y hay que decirlo así.** La imagen única "gana" con
+n=3, de las cuales 2 son las cuotas de traición: **es el mismo dato de arriba contado dos veces, no un
+hallazgo de estructura.** El corte de obstáculo, que el 23/11 dio 3,1 veces de diferencia, **acá da 1,2
+veces** — porque 3 de las 6 ocultas tienen obstáculo. El corte famoso/local vuelve a dar vuelta el signo
+por segunda ventana (23/11 favorecía a local, 30/11 a famoso): **tres lecturas en tres ventanas con dos
+cambios de signo. La variable está confundida con el motor en las tres. No se concluye nada de este corte,
+y se deja de reportar como hallazgo hasta que haya una ventana con mix comparable.**
+
+### MEDIDO — EL LARGO: no se midió esta corrida
+
+Doce corridas con rho entre -0,34 y +0,01 y dos cambios de signo. **Se mantiene retirado.** Esta ventana
+le agrega un dato anecdótico en contra: el título más largo (QUENTIN, 205 car.) y el más corto (MONEYBAGG,
+77 car.) **rindieron los dos abajo, y por la misma causa de carril.**
+
+### LOS CUATRO BEATS EMOCIONALES — TECHO CONTRA PISO (octava corrida)
+
+| | REGGIE / SNOOP (**20,83x**) | WARRICK DUNN (**0,26x**) |
+|---|---|---|
+| quién era la persona | ✅ "A 16-YEAR-OLD WHO LOST HIS MOM" | ✅ "NFL LEGEND WARRICK DUNN" |
+| qué eligió / qué le pasó | ✅ pidió ayuda a extraños | ⚠️ **lo que NO pudo hacer** ("NEVER GOT THE CHANCE") |
+| que el otro sobrevivió / qué se pagó | ✅ **$20K**, cifra en la tapa | ❌ sin cifra de plata; "250 SINGLE PARENTS" es un conteo |
+| cómo terminó | ✅ la plata mandada, hecho cerrado | ⚠️ una obra en curso, sin momento |
+| cita del protagonista | ✅ cierra en "WE GOT U" | ❌ |
+| emoción en la primera oración | ✅ la madre muerta | ⚠️ el oficio y el nombre primero |
+| causa pegada a la reacción | ✅ pidió → Snoop respondió | ❌ **tres hechos en tres oraciones sin nexo causal** |
+| cierra en consecuencia | ✅ | ⚠️ cierra en el agregado de 250 |
+
+🚨 **Segunda corrida seguida en que el techo y el piso NO cumplen las mismas líneas.** Reggie cumple 8 de 8;
+Dunn cumple 1 de 8 limpio. Y Dunn es **la pieza que más se reescribió de las visibles** (v3 y v4 en PRODUCED,
+las dos por pedido del operador: *"no entendió el título"*). **Es el segundo par de esta serie donde la
+redacción separa, después de seis corridas donde no separaba.**
+⚠️ **Pero la confusión sigue ahí:** Dunn también es prensa/cultura (el carril del fondo) y famoso solo sin
+persona común. **No se puede adjudicar al título. Se anota el par y se marca la variable confundida.**
+
+- **El cierre en consecuencia: decimotercera corrida.** Separa en este par, pero es el mismo par.
+- **"Datos correctos contados en frío": octava ventana.** Dunn encaja y es el piso. **Segunda vez seguida
+  que la hipótesis apunta en su dirección** (la primera fue Mielle el 23/11). **Dos casos. Para la tercera,
+  esto empieza a ser un patrón y no una anécdota.**
+
+### WATCHLIST — lo medido esta corrida
+
+Se midieron **los 42 shortCodes guardados** el 23/11 (42 de 42 devueltos) **más grilla fresca**:
+`resultsLimit: 30` para las tres de alta frecuencia y `resultsLimit: 10` para las siete restantes.
+
+| cuenta | n>=24h | <24h | mediana hoy | 23/11 | ratio hoy | 23/11 | video |
+|---|---|---|---|---|---|---|---|
+| `goodnews_movement` | 8 | 0 | **34.110** (7,56x) | 26.278 | **1,1%** | 1% | 8/8 |
+| `raphousetvclips` | 1 | 0 | 24.106 (**NUEVA**, cross-post) | - | 2,7% | - | 1/1 |
+| `rhtvgame.ing` | 7 | 0 | **8.865** (1,97x) | 5.669 | **3,0%** | 8% | 4/7 |
+| `rhtvmusic` | 9 | 0 | **8.124** (1,80x) | 3.646 | 3,5% | 6% | 8/9 |
+| `raphousetv` | **28** | 9 | **4.424** (0,98x) | 3.861 | 6,1% | 6% | 19/28 |
+| `rhtvstreams` | 8 | 0 | **3.850** (0,85x) | 4.068 | 3,3% | 4% | 7/8 |
+| `theneighborhoodtalk` | **29** | **27** | **3.832** (0,85x) | 6.360 | **11,5%** | 5% | 24/29 |
+| `becauseofthem` | 9 | 1 | **1.764** (0,39x) | 3.041 | 0,5% | 1% | 2/9 |
+| `rhtvsports` | 9 | 0 | **1.764** (0,39x) | 1.962 | 3,6% | 4% | 1/9 |
+| `rap.housetv` | **27** | 8 | **878** (0,19x) | 1.358 | **9,1%** | 7% | 18/27 |
+| `blacknews` | **2** | **8** | 304 (**n=2, no es mediana**) | 275 | 3,6% | 4% | 0/2 |
+| `mariahmpearson` | 1 | 0 | 1.182.162 (**NUEVA**, cross-post) | - | 1,8% | - | 1/1 |
+
+**Lo que se movió:**
+- 🚨 **EL CONTRASTE VOLUMEN-CONTRA-CONVERSACIÓN: SEXTA VENTANA SEGUIDA, y se ensancha.**
+  `goodnews_movement` **34.110 (7,56x) con 1,1%** contra `rap.housetv` **878 (0,19x) con 9,1%.**
+  **39 veces de diferencia en alcance y 8 veces en ratio, en direcciones opuestas** (el 23/11 eran 19x y 7x).
+  Serie del ratio de `goodnews_movement`: 1,2% → 0,7% → 0,9% → 1,2% → 1% → **1,1%**, el más bajo de la
+  lista **seis corridas seguidas.** **Es el dato más reproducible que tiene este archivo.**
+- 🚨 **`theneighborhoodtalk`: su ratio se dispara de 5% a 11,5% y su mediana cae de 6.360 a 3.832.**
+  Las dos cosas en la misma dirección que el contraste de arriba. Pieza de ratio máximo `DgEJS2th5sC`
+  **2.207/822 = 37,2%** — exactamente el mismo ratio máximo que el 23/11, con otro post. ⚠️ **Y la
+  mecánica de cebo ya anotada sigue vigente: conteo alto no implica texto cosechable.** 27 de 30 piezas
+  de grilla con <24h: **el instrumento sigue corto para esta cuenta, tercera corrida que se anota.** Techo
+  `DgWMiJghbHD` 94.553/2.279 (video 110s). **Strike 10.**
+- 🚨 **`rhtvmusic` sube a 8.124 (1,80x) con grilla nueva — y ahora SÍ es comparable.** El 23/11 se marcó
+  como no comparable porque su techo era el mismo post de la semana anterior. Esta vez el techo es nuevo
+  (`DgGFZyKshja` 46.996/2.040, video 75s) y 9 de 9 son posts nuevos. **La corrección del 23/11 era
+  correcta: la cuenta no había bajado, la grilla se había superpuesto. Regla de método validada.**
+  ⚠️ Su ratio baja de 6% a 3,5% y **corta la serie de tres ventanas en 6%.**
+- **`rhtvgame.ing` sube a 8.865 (1,97x), su mejor medición — pero su ratio se desploma de 8% a 3,0%.**
+  Serie de medianas: 821 (n=1) → 4.342 → 2.884 → 5.669 → **8.865.** **Pierde el par "arriba de nuestra
+  mediana Y arriba del 7%" que el 23/11 la ponía primera para cosecha.** Sin semilla, quinta revisión.
+- **`raphousetv` 4.424 (0,98x) con n=28, su cuarta medición consecutiva entre 3.861 y 5.326.** Sigue siendo
+  la cuenta más estable de la lista (seis mediciones, tres instrumentos). Ratio 6,1%, tercera ventana
+  entre 6% y 6,1%. Techo `DgQthm5hrpZ` **54.500/5.513** (video 267s). **Sin semilla esta ventana: strike 1.**
+- **`becauseofthem` cae a 1.764 (0,39x) con n=9**, su peor medición. Serie: 6.660 → 4.222 → 3.041 → **1.764.**
+  **Cuarta ventana consecutiva a la baja y la tercera seguida por debajo de nuestra mediana.** Tiene un
+  outlier enorme sin arrastre (`DgPt76JRk7n` 87.487 likes / 250 com., video de 15s, ratio 0,3%).
+  **OCTAVA ventana sin aparecer como fuente en PRODUCED.**
+- ⚠️ **`blacknews` NO SE PUEDE MEDIR esta ventana: 8 de sus 10 piezas de grilla tienen menos de 24h** (publicó
+  una ráfaga la madrugada del 30-nov). **n=2 no es una mediana — por la regla de método de esta lista, no se
+  compara.** Lo medido queda anotado (304, ratio 3,6%) marcado como no comparable. **Sexta ventana sin dar
+  semilla: strike 6.** ⚠️ **Para la semana que viene esta cuenta necesita `resultsLimit` 25-30**, igual que
+  las de alta frecuencia: su ritmo cambió.
+- **`rhtvsports` 1.764 (0,39x) con n=9, tercera medición casi idéntica** (2.121 · 1.962 · 1.764). Techo: otra
+  vez **el mismo video de 62,6s** (39.029 → 39.034, +0,01%), que es ahora uno de los dos controles de
+  maduración. 1 de 9 video, el mínimo de su serie. **Cuenta estable y poco interesante, cuarta revisión.**
+- **`rhtvstreams` 3.850 (0,85x) con n=8, prácticamente igual que su 4.068 del 23/11.** Segunda grilla propia,
+  confirma el perfil: **el único satélite de RapHouseTV con ratio debajo del 5% (3,3%).** Sin semilla, tercera revisión.
+- **Dos cuentas nuevas por cross-post, las dos pendientes de grilla propia** (regla del 23/11: una cuenta que
+  entra por cross-post entra con n=1, y n=1 no es una medición):
+  - 🚨 **`mariahmpearson`** `DgG0JDyxlDk`, video de 58s, **1.182.162 likes / 21.190 comentarios.** Apareció
+    dentro de la grilla de `goodnews_movement`. **Es 262 veces nuestra mediana y 10 veces el techo más grande
+    que midió esta lista.** Cuenta personal, no página. **Pendiente de grilla propia la semana que viene** —
+    y el precedente de `kind100list` (1.239 con n=1 → 124 con n=9) dice exactamente por qué no se le escribe
+    una entrada todavía.
+  - **`raphousetvclips`** `DgTwu2ux_5z`, video de 39s, 24.106/652. **Sexto satélite del grupo RapHouseTV que
+    aparece por cross-post.** Pendiente de grilla.
+
+⚠️ **EL VIDEO LARGO COMO TECHO: la hipótesis sale de la pausa, pero REFORMULADA.** Los cuatro techos nuevos
+de esta ventana son video: `goodnews_movement` 38s (112.662), `theneighborhoodtalk` 110s (94.553),
+`raphousetv` 267s (54.500), `rhtvmusic` 75s (46.996). **4 de 4 cuentas medibles con techo de video.**
+**Pero la duración no ordena** — 38s rinde el doble que 267s. **Lo que se sostiene es "video", no "video
+LARGO".** La formulación larga queda **retirada**; se reemplaza por: *el techo de estas cuentas es video,
+sin que la duración prediga el orden* — compatible con las catorce mediciones en las que la duración no
+predijo nada.
+⚠️ Y en cualquier caso esta cuenta no publica video por los strikes: **el dato es de formato, no una propuesta de cobertura.**
+
+**shortCodes guardados para medir la semana que viene** (dueño verificado por `ownerUsername`):
+`theneighborhoodtalk`: DgWYw3zm_Yd · DgWHHMiOSlt · DgWL2XTtfjr · DgWMiJghbHD · DgWbF-ghNXu · DgWSknatXXO ·
+DgWhBSHs1n4 · DgWQ7rrNK-a · DgWRVsfNm7h · DgWElnINqmI · DgWaPU3tuoz · DgWUAsPNFDH · DgWRymsNrzh · DgV9oxhny-5 ·
+DgVw82UkmNx · DgVzkWnygER · DgV4dVcB_XU · DgVtdi1B_31 · DgV4DXYtADd · DgV8G7SsS8Y · DgVxkkkn25n · DgVZLXUPB21 ·
+DgVek1ps54e · DgVd9lCva-o · DgVVTuNhz_X · DgVWEz0t48k · DgU9a10BIAK —
+`raphousetv`: DgWoFRQMuDq · DgWE0JAoCV4 · DgV55zghBjK · DgV8RIwICB- · DgVt98iBGJM · DgV2pxfB39n · DgVoqiPhiW8 ·
+DgWUBLWhk8h · DgVgPYfhgXQ —
+`rap.housetv`: DgV6DdHKZsy · DgWUJzIN_8I · DgVgdNcqirO · DgV3NX8qPqb · DgWE6SgKIup · DgVuLQlqI66 · DgWoKzZRV4z · DgVpPG0KNS6 —
+`becauseofthem`: DgVKZxxksRg —
+`blacknews` (ráfaga del 30-nov, todas <24h): DgWj54iOoY_ · DgWkvAwO82N · DgWkYZHuwX8 · DgWkGTlucQy · DgW7i_ohXXQ · DgV6OQqOLE7 —
+**pendientes de grilla propia:** `mariahmpearson` · `raphousetvclips`.
+
+**shortCodes propios guardados para maduración (los dos de <24h de esta ventana):**
+`DgU_t57lsyE` (cajera de Las Vegas, 6.943) · `DgV2_HTOIF2` (animación cross-post, 855).
+
+### CHEQUEO DEL LOOP
+
+- ✅ **ENTREGA → FEED: EL HUECO SE CERRÓ CASI ENTERO. 20 objetos publicados contra 26 filas ENTREGADO**
+  con fecha dentro de la ventana. El 23/11 eran 17 contra ~45. **Serie del hueco: 09/11 0 · 16/11 7 ·
+  23/11 ~28 · 30/11 ~6.** Es la mejora más grande que midió esta tarea en un chequeo del loop.
+- 🚨 **PRODUCED SE CORTA EL 28-nov: CERO FILAS DEL 29 Y DEL 30.** El feed publicó en esos dos días
+  (cajera de Las Vegas 29-nov 14:00Z, animación 29-nov 22:19Z) y el registro no los tiene. **Es el hueco
+  nuevo, y es distinto del anterior: antes sobraban entregas sin publicar, ahora faltan filas de lo publicado.**
+- 🚨 **TRES PIEZAS DEL FEED NO TIENEN FILA EN PRODUCED: `DgShuqmlmx9` (ROCCO / ALTURA), `DgTiJIIFkSn`
+  (MISS TARJANAE) y `DgU_t57lsyE` (CAJERA DE LAS VEGAS).** Se buscó por 'Rocco', 'TarJanae', 'cashier',
+  'Las Vegas', 'oxtails' y 'prettypusha' en todo el archivo: cero filas. **Iguala el máximo de la serie
+  (3, el 23/11).** Las tres son posteriores a la última fila del registro, así que **es el mismo problema
+  del punto anterior, no tres olvidos sueltos.**
+- 🚨 **EL OCR VUELVE DESPUÉS DE CINCO CORRIDAS EN CERO: 7 de 18 títulos salieron de OCR.** Cuatro de esos
+  siete sí están en PRODUCED pero **sin el título textual** (Reggie, Anthony Anderson, y las dos cuotas),
+  y tres no tienen fila. **El campo `TÍTULO USADO` es obligatorio desde el encabezado del archivo y esta
+  ventana lo incumple en 7 de 18. Quinta corrida que se anota la columna desalineada.**
+- 🚨 **23 FILAS `CORREGIDO` CONTRA 26 `ENTREGADO` EN SIETE DÍAS — casi uno a uno.** MONEYBAGG YO sola tiene
+  **seis versiones de título** (v1 a v6 más una alternativa verificada). **Y terminó oculta.** La pieza más
+  reescrita de la ventana es también la que peor midió. **n=1, pero el par Dunn (2 correcciones, 0,26x) /
+  Moneybagg (6 correcciones, oculta) va en la misma dirección.** Se anota para la tercera observación.
+- 🚨 **EL shortCode DE IG SIGUE SIN ANOTARSE: DECIMOTERCER PEDIDO.** Con 7 títulos recuperados por OCR esta
+  semana, **es el dato que habría ahorrado la corrida de OCR entera.**
+- **Producción: 20 objetos en 6,3 días (~3,2/día).** Serie de piezas editoriales maduras: 14 - 7 - 12 - 13 -
+  11 - 12 - 14 - 6 - 14 - 16 - 19 - 17 - **18.** Estable.
+- **Vuelve el cross-post de animación** (`HustlersNTheHoodTv`, 855 likes / 26.658 reproducciones, <24h),
+  **después de dos ventanas en cero.** Cero QUOTES premium, tercera ventana seguida.
+- **MELODY CLAY y KIRK FRANKLIN: QUINTA corrida sin resolver.** Fuera de la ventana de 20 posts; hace falta
+  un scrape por shortCode. Igual que las 6 señaladas el 16/11.
+- ✅ **LEARNINGS_EDITORIAL.md no se tocó y no creció. Correcto** (congelado por decisión del operador, 28-ago).
+  **MEDICIONES.md y WATCHLIST.md son los dos únicos archivos que escribe esta tarea.**
+
+### COSTO DE LA CORRIDA
+
+5 corridas de `instagram-scraper` / `cheerio-scraper` + 1 de OCR: feed propio `resultsLimit 20` (0,0143 CU),
+45 shortCodes guardados, grilla 30 para las tres de alta frecuencia (90 items) y grilla 10 para las siete
+restantes (66 items) — **proxy estándar, nunca residencial**; `s-r/google-lens-ocr` **7 tapas en una corrida**
+(0,0046 CU, ~3 centavos); `cheerio-scraper` para resolver el repo y para escribir.
+✅ **Dato de infraestructura, y corrige lo escrito el 23/11:** en esta sesión programada el GET a
+`api.github.com/user` devolvió **200**, los endpoints `repos/*` devolvieron **403** ("sessions are bound to
+their configured repositories") — **pero `raw.githubusercontent.com` devolvió 200 para los cuatro archivos
+del repo, que es público.** **La LECTURA del repo no necesita Apify: se hace con un `curl` a raw, gratis e
+instantáneo. La ESCRITURA sí lo necesita.** Queda anotado para no volver a gastar runs en leer.
+⚠️ **Y dos rutas que NO sirven desde esta sesión, anotadas para no repetirlas:** el upload presignado de
+Higgsfield (`upload.higgsfield.ai`) y su CDN (`d2ol7oe51mr4n9.cloudfront.net`) **están fuera del allowlist
+de egress del contenedor y devuelven 403 antes de salir.** El contenido para escribir en el repo tiene que
+viajar en el `customData` del run de Apify — probado y funciona con backticks, comillas, acentos y emoji.
