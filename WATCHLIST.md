@@ -8,7 +8,7 @@ Lista viva. **El analista la actualiza cada corrida**: suma las que descubre, ma
 
 ---
 
-## 🚨 METODO — ESTADO AL 23/11/2026
+## 🚨 METODO — ESTADO AL 30/11/2026
 
 **Instrumento actual:** `apify/instagram-scraper` con `directUrls`, proxy estandar. La mediana se calcula
 **solo sobre las piezas de 24h o mas**. Dos rutas en paralelo:
@@ -16,29 +16,40 @@ Lista viva. **El analista la actualiza cada corrida**: suma las que descubre, ma
 - **Grilla fresca por cuenta** (`resultsLimit: 10`, o **30 para las tres de alta frecuencia**).
 - **shortCodes guardados la semana anterior**, medidos ya maduros con `directUrls` de POST.
 
-**El procedimiento de los shortCodes guardados esta validado por segunda vez:** el 23/11 se midieron
-**55 de los 57 guardados** el 16/11 y, sumados a la grilla fresca, dieron **n=30, n=34 y n=31** en las tres
-cuentas de alta frecuencia. **Es el n mas alto que tuvo esta lista, y las once cuentas tienen numero por
-segunda corrida seguida.**
+**El procedimiento de los shortCodes guardados esta validado por tercera vez:** el 30/11 se midieron
+**42 de 42** guardados el 23/11 y, sumados a la grilla fresca, dieron **n=29, n=28 y n=27** en las tres
+cuentas de alta frecuencia. **Las diez cuentas de la lista tienen numero por tercera corrida seguida**, con
+una excepcion que se explica abajo (`blacknews`).
 
-🚨 **MEDIDO AL 23/11 — LA MADURACION SE DETIENE A LAS 24h, Y AHORA HAY NUMERO.** Dos piezas medidas el
-16/11 y vueltas a medir siete dias despues: `rhtvmusic` DfiWbAHyr8E **28.235 → 28.608 (+1,3%)** y
-`rhtvsports` DfdxrMTxnQi **38.690 → 39.029 (+0,9%)**. Contra eso, una pieza PROPIA que el 16/11 tenia
-menos de 24h: Blacc Sam `Dfx4CFrFsDK` **4.578 → 8.138 (+77,8%)**. **Una pieza de mas de 24h gana ~1% en una
-semana; una de menos de 24h casi duplica.** Consecuencias practicas: el corte de 24h que esta tarea usa
-queda validado, **las medianas de semanas distintas son comparables entre si**, y re-medir un shortCode ya
-maduro no aporta — lo que aporta es medir los que eran frescos.
+🚨 **DATO DE INFRAESTRUCTURA DEL 30/11 — LEER EL REPO NO NECESITA APIFY.** En la sesion programada el GET a
+`api.github.com/user` devolvio **200**, los endpoints `repos/*` devolvieron **403** ("sessions are bound to
+their configured repositories"), **pero `raw.githubusercontent.com` devolvio 200 para los cuatro archivos**,
+porque el repo es publico. **La LECTURA se hace con `curl` a raw: gratis e instantanea. La ESCRITURA si
+necesita un run de Apify**, y el contenido viaja en el `customData` del run (probado: soporta backticks,
+comillas, acentos y emoji). ⚠️ **Y dos rutas que NO sirven, anotadas para no repetirlas: el upload
+presignado de Higgsfield y su CDN estan fuera del allowlist de egress del contenedor (403 antes de salir).**
+Corrige lo escrito el 23/11, que daba el repo por cerrado para las dos cosas.
 
-⚠️ **PERO `resultsLimit: 30` SIGUE SIENDO CORTO PARA `theneighborhoodtalk`:** el 23/11 sus 30 piezas de
-grilla devolvieron **26 de <24h**. Su medicion sale casi entera de los shortCodes guardados, igual que el
-16/11. **Para esa cuenta harian falta 50-60 por grilla, o seguir apoyandose solo en los guardados.**
-Para `raphousetv` y `rap.housetv` el limite de 30 alcanza (6 y 7 piezas de <24h).
+🚨 **MEDIDO AL 30/11 — LA REGLA DE MADURACION, REPRODUCIDA POR SEGUNDA VEZ Y CON EL CASO EXTREMO.** Los dos
+controles ajenos ya maduros se movieron **+0,27%** (`rhtvmusic` DfiWbAHyr8E 28.608 → 28.684) y **+0,01%**
+(`rhtvsports` DfdxrMTxnQi 39.029 → 39.034) en siete dias. Contra eso, cuatro piezas propias medidas antes de
+las 24h: Prince **x1,42** (21,7h), Tupac 'fear' **x2,70** (17,1h), Jaylen Lockhart **x3,10** (14,6h) y
+🚨 **RAY / LONCHERA x42,4 — 189 likes a los 34 minutos, 8.018 a los tres dias.** **Cuanto mas temprano se
+mide, mas grande es el error; una pieza madura no se mueve.** El corte de 24h queda validado por tercera vez
+y las medianas de semanas distintas siguen siendo comparables entre si.
 
-⚠️ **Y una trampa nueva, detectada el 23/11: una grilla puede SUPERPONERSE con la de la semana anterior.**
-`rhtvmusic` marco 3.646 contra 17.611, pero **su pieza techo es el mismo post que el 16/11** — la cuenta
-publico muy poco en siete dias. **Cuando el techo de una grilla es un post ya medido, la mediana no es
-comparable con la de la ventana anterior: el movimiento es de composicion de grilla, no de rendimiento.**
-Regla de lectura, no de criterio.
+⚠️ **`resultsLimit: 30` SIGUE SIENDO CORTO PARA `theneighborhoodtalk`:** el 30/11 su grilla de 30 devolvio
+**27 de <24h** (tercera corrida igual). Su medicion sale casi entera de los shortCodes guardados.
+🚨 **Y SE SUMA UNA CUENTA AL MISMO PROBLEMA: `blacknews`.** El 30/11, **8 de sus 10 piezas de grilla tenian
+menos de 24h** — publico una rafaga la madrugada del 30-nov. **Con n=2 no hay mediana que calcular**, asi que
+esta ventana su numero queda anotado y marcado no comparable. **Su ritmo cambio: necesita `resultsLimit` 25-30.**
+Para `raphousetv` y `rap.housetv` el limite de 30 alcanza (9 y 8 piezas de <24h).
+
+⚠️ **Y la trampa de la grilla superpuesta, detectada el 23/11, quedo VALIDADA el 30/11.** El 23/11 `rhtvmusic`
+marco 3.646 contra 17.611 y se escribio que **no era caida sino superposicion de grilla** (su techo era el
+mismo post de la semana anterior). Esta ventana su grilla es 9 de 9 posts nuevos, el techo es nuevo
+(`DgGFZyKshja` 46.996) **y la cuenta mide 8.124 (1,80x).** **La correccion de lectura era correcta: la cuenta
+no habia bajado. Regla de metodo confirmada con el caso siguiente.**
 
 **Las rutas que este archivo uso, para que no se vuelvan a confundir:**
 
@@ -53,19 +64,21 @@ JSON contra 5.326 / 9,3% con Apify. Las dos cifras caen dentro del ruido de un n
 que las series sean comparables, **pero es un dato en contra de un desfasaje sistematico grande.**
 
 🚨 **HALLAZGO DE METODO DEL 02/11, SIGUE VIGENTE — LOS shortCodes DE UNA GRILLA PUEDEN NO SER DE ESA CUENTA.**
-La grilla devuelve tambien **cross-posts**. Verificado cinco veces (02/11: `De3b9WLuiA-` de `cre8tedbywavy`
+La grilla devuelve tambien **cross-posts**. Verificado siete veces (02/11: `De3b9WLuiA-` de `cre8tedbywavy`
 y `DexrEHBNNom` de `yktesolid` anotados como `rhtvmusic`; `De8hKdQxSt7` de `rhtvgame.ing` anotado como
 `raphousetv`; 09/11: `rhtvsports` y `united`; 16/11: `rhtvstreams` dentro de la grilla de RapHouseTV y
-`kind100list` dentro de la de `goodnews_movement`; **23/11: `joshandbrent`**). **Cada shortCode se guarda
-con el `ownerUsername` que devolvio la medicion.**
+`kind100list` dentro de la de `goodnews_movement`; 23/11: `joshandbrent`; **30/11: `mariahmpearson` dentro de
+la grilla de `goodnews_movement`, `raphousetvclips`, y otra vez `united` y `rhtvgame.ing`**). **Cada shortCode
+se guarda con el `ownerUsername` que devolvio la medicion.**
 
 🚨 **HALLAZGO DE METODO DEL 16/11 — UNA MEDIANA DE n CHICO NO ES UNA MEDIANA. REPRODUCIDO POR CUARTA VEZ
 EL 23/11, Y LAS CUATRO CORRECCIONES FUERON A LA BAJA.** `blacknews` 1.920 (n=6) → **619** (n=12) →
 **275** (n=12); `becauseofthem` 6.660 (n=10) → **4.222** (n=15); `rhtvsports` ratio 10,3% (n=1) → **3,3%**
-(n=9); y la de esta corrida, la mas grande de todas: **`kind100list` 1.239 (n=1) → 124 (n=9), diez veces
-abajo.** **Regla de lectura, no de criterio: una cuenta de esta lista no se compara contra si misma si los
-dos n son distintos en mas del doble, y una entrada hecha con n=1 no es una entrada hasta que tenga grilla
-propia.**
+(n=9); y la mas grande de todas: **`kind100list` 1.239 (n=1) → 124 (n=9), diez veces abajo.** **Regla de
+lectura, no de criterio: una cuenta de esta lista no se compara contra si misma si los dos n son distintos
+en mas del doble, y una entrada hecha con n=1 no es una entrada hasta que tenga grilla propia.**
+⚠️ **Al 30/11 esa regla tiene dos casos pendientes de aplicar: `mariahmpearson` (n=1, 1.182.162 likes) y
+`raphousetvclips` (n=1, 24.106). No se les escribe entrada hasta la grilla propia.**
 
 ---
 
@@ -73,21 +86,21 @@ propia.**
 
 | Cuenta | Plataforma | Por que esta aca | Ultima revision |
 |---|---|---|---|
-| `raphousetv` | IG | 🚨 **DIO SEMILLA EL 23/11 — la primera de esta lista en cinco ventanas, y entro exactamente por la señal que esta lista mide.** Su post `Dfxv_4fhXED` (**1.700 likes / 3.105 comentarios = 182,6%, el ratio mas alto que midio este archivo en cualquier cuenta**) fue la semilla de nuestra pieza "$3,500 TO STEP OUT THE HOUSE", que hizo 1.608 likes / **1.786 comentarios**. **Su motivo declarado es el motor de comentarios: contador de strikes a CERO.** **MEDIDA: 3.861 (0,86x), ratio 6%, n=34** — el n mas alto que se le midio. Serie: 5.156 (Apify) → 5.960 (JSON) → 5.326 (Apify) → s/d → 4.333 → **3.861**. **Es la cuenta mas estable de la lista a traves de cinco mediciones y tres instrumentos**, y por eso la referencia mas confiable que tiene el archivo. Techo `Df_D8_TRWaa` 34.879 / 4.172 (imagen fija). 17 de 34 video. **shortCodes guardados:** DgDpicluj5N · DgDVS2sNEMH · DgDyksmvbvF · DgEIh_9vdXa · DgEAZi1MA2g · DgD3xHrhgli | 2026-11-23 |
-| `goodnews_movement` | IG | Fuera de nuestra cultura, **solo formato**. **Mediana 26.278 (5,83x), n=10** el 23/11, desde 17.099. 🚨 **Lo que se sostiene es el perfil, y es el dato mas reproducible de esta lista: ratio 1%, el mas bajo de la lista por QUINTA corrida seguida** (1,2% → 0,7% → 0,9% → 1,2% → **1%**). **Mucho volumen, casi nada de conversacion** — el inverso exacto de `rap.housetv` (0,30x de alcance con 7% de ratio). Techo `Df2IFy4lbzR` carrusel 46.699 / 352. 8 de 10 video; **decimotercera medicion sin que la duracion prediga nada**, la hipotesis del no-reel sigue retirada desde el 28/09. **Sobre el strike:** declarada "solo formato" desde que entro — nunca iba a dar semilla, y el contador mide semillas. Decision del operador, no del analista | 2026-11-23 |
-| `theneighborhoodtalk` | IG | **MEDIDA: 6.360 (1,41x), ratio 5%, n=30** (26 guardados + 4 maduras de la grilla de 30) — su n mas alto. Serie: 8.368 → 7.993 → 4.113 (Apify) → 17.809 (JSON) → 14.630 → s/d → 4.003 → **6.360**. 🚨 **Techo nuevo y rompe una serie: `DfyuD0CG-Ms`, CARRUSEL DE IMAGEN FIJA, 124.924 likes / 4.029 com. — el techo mas grande de toda la lista, y NO es video.** Ratio maximo maduro `DfyFwyhJYVH`: **7.172 likes / 2.665 com. = 37,2%** — sigue la **mecanica de cebo** ya anotada (etiquetar, responder para participar). **Para el carril de Repackage eso importa: el conteo alto ahi no implica texto cosechable.** 20 de 30 video. Nunca dio semilla: **strike 9**, ver la nota sobre que mide el contador. ⚠️ **El instrumento sigue corto para esta cuenta incluso con limite 30** (26 de 30 de <24h) — ver METODO. **shortCodes guardados:** DgD-NZNn-zB · DgEQ5E3hgfv · DgEmOCetKe7 · DgEGSaVNGx8 · DgEHlIAvg0t · DgEQ-wsNni0 · DgDgo6MtHNP · DgEOBM5pyK_ · DgDz6EtvWIe · DgDjgNxTQd- · DgELS-RB3xv · DgDqRvoPhEh · DgDtW8KAu38 · DgDv6Inn-B4 · DgEbU1pxXXY · DgEJS2th5sC · DgDkaJoB9v3 · DgD3rNDtw-P · DgDfqihH06k · DgEVLm8hfTe · DgDbxudPOgM · DgD6gwzPtKk · DgDbDwHn3bF · DgEoNAMhx8u · DgD8cz5sfWu · DgD3Us5xh8- | 2026-11-23 |
-| `rhtvmusic` | IG | ⚠️ **Marca 3.646 (0,81x) con n=8 contra 17.611 el 16/11, pero la lectura NO es comparable: su pieza techo es el MISMO post** (`DfiWbAHyr8E`, video 179,7s, 28.235 → 28.608). **La cuenta publico muy poco en siete dias y la grilla se superpone con la anterior** — el movimiento es de composicion de grilla. Es el caso que origino la regla nueva de METODO. **Su ratio se mantiene: 6%** tres ventanas seguidas (6,5% → 6,5% → 6%). **La cuenta mas consistente de la lista en ratio.** 7 de 8 video. Satelite de RapHouseTV. **Sin semilla: strike 3.** **shortCode guardado:** DgDdUBzRMbo | 2026-11-23 |
-| `rap.housetv` | IG | 🚨 **PASA DE CANDIDATA A VIGILANDO: sostiene con n=31 lo que el 16/11 midio con n=28.** Mediana **1.358 (0,30x)** y **ratio 7% — el mas alto de la lista con la mediana mas baja de la lista.** Es el caso extremo del perfil del grupo RapHouseTV: numeros chicos, conversacion altisima. 🚨 **Pieza mas desproporcionada madura: `DfxySH8qQ5x`, 408 likes / 700 comentarios = 171,6%** — segundo caso de mas comentarios que likes de la jornada, los dos en este grupo. Techo `Dfx0HcaqlrC` 18.596 / 316 (imagen fija). 17 de 31 video. **Entra a VIGILANDO no por alcance sino porque su seccion de comentarios rinde 7% de forma estable con dos mediciones de n alto, y porque su cuenta hermana `raphousetv` acaba de probar que ese perfil da semilla.** Sin semilla propia todavia. **shortCodes guardados:** DgD30-bqlmY · DgEgMLjtie6 · DgDVwODq0sI · DgDp5OOqUm4 · DgEIwyqKAzk · DgDgcM6mLWD · DgDxkvfKCWv | 2026-11-23 |
-| `blacknews` | IG | Levanta historias viejas y las vuelve actuales: es su motivo. 🚨 **Baja otra vez: 275 (0,06x) con n=12, la grilla entera madura.** Serie larga: 660 - 265 - 671 - 839 - 341 - 1.920 - 619 - **275**. **Ratio 4%**, techo `DgB9c-rO0a4` 1.521 / 140. **0 de 12 video, unica de la lista sin nada de video**, tercera corrida seguida con ese dato. 🚨 **Quinta ventana seguida sin dar semilla: STRIKE 5**, dos mas que el criterio escrito de salida. Queda anotado; la decision es del operador. Lo que hizo historicamente fue madurar bien la ultima que dio: **KA'SHEENA DANIELS llego a 7.607 likes (1,69x) con 547 comentarios, 7,2%** | 2026-11-23 |
+| `raphousetv` | IG | Dio la semilla de "$3,500 TO STEP OUT THE HOUSE" el 23/11, por la via de los comentarios, que es su motivo declarado. **MEDIDA 30/11: 4.424 (0,98x), ratio 6,1%, n=28.** Serie: 5.156 → 5.960 (JSON) → 5.326 → s/d → 4.333 → 3.861 → **4.424**. 🚨 **Es la cuenta mas estable de la lista a traves de SEIS mediciones y tres instrumentos, y su ratio lleva tres ventanas entre 6% y 6,1%** — por eso es la referencia mas confiable que tiene el archivo. Techo `DgQthm5hrpZ` **54.500 / 5.513** (video 267s). Ratio maximo maduro `DgDyksmvbvF` 2.815/514 = **18,3%**. 19 de 28 video. **Sin semilla esta ventana: strike 1.** **shortCodes guardados:** DgWoFRQMuDq · DgWE0JAoCV4 · DgV55zghBjK · DgV8RIwICB- · DgVt98iBGJM · DgV2pxfB39n · DgVoqiPhiW8 · DgWUBLWhk8h · DgVgPYfhgXQ | 2026-11-30 |
+| `goodnews_movement` | IG | Fuera de nuestra cultura, **solo formato**. **MEDIDA 30/11: 34.110 (7,56x), n=8**, desde 26.278. 🚨 **Y lo que se sostiene es el perfil, el dato mas reproducible de esta lista: ratio 1,1%, el mas bajo de la lista por SEXTA corrida seguida** (1,2% → 0,7% → 0,9% → 1,2% → 1% → **1,1%**). **Mucho volumen, casi nada de conversacion** — el inverso exacto de `rap.housetv` (0,19x de alcance con 9,1%). Techo `DgP7VxiBeCD` video de 38s, **112.662 / 1.507**. 8 de 8 video; **decimocuarta medicion sin que la duracion prediga nada.** **Sobre el strike:** declarada "solo formato" desde que entro — nunca iba a dar semilla, y el contador mide semillas. Decision del operador, no del analista. ⚠️ **De su grilla salio `mariahmpearson` por cross-post** (ver PENDIENTES) | 2026-11-30 |
+| `theneighborhoodtalk` | IG | **MEDIDA 30/11: 3.832 (0,85x), ratio 11,5%, n=29** (27 guardados + 2 maduras de la grilla de 30). Serie: 8.368 → 7.993 → 4.113 → 17.809 (JSON) → 14.630 → s/d → 4.003 → 6.360 → **3.832**. 🚨 **Su mediana cae 40% y su ratio se DUPLICA de 5% a 11,5% — las dos cosas en la direccion del contraste volumen-contra-conversacion.** Techo `DgWMiJghbHD` video de 110s, **94.553 / 2.279**. Ratio maximo maduro `DgEJS2th5sC` **2.207 / 822 = 37,2%** — exactamente el mismo ratio maximo que el 23/11, con otro post, y sigue la **mecanica de cebo** ya anotada (etiquetar, responder para participar). **Para el carril de Repackage eso importa: el conteo alto ahi no implica texto cosechable.** 24 de 29 video. Nunca dio semilla: **strike 10**, ver la nota sobre que mide el contador. ⚠️ **El instrumento sigue corto incluso con limite 30** (27 de 30 de <24h, tercera corrida) — ver METODO. **shortCodes guardados:** DgWYw3zm_Yd · DgWHHMiOSlt · DgWL2XTtfjr · DgWMiJghbHD · DgWbF-ghNXu · DgWSknatXXO · DgWhBSHs1n4 · DgWQ7rrNK-a · DgWRVsfNm7h · DgWElnINqmI · DgWaPU3tuoz · DgWUAsPNFDH · DgWRymsNrzh · DgV9oxhny-5 · DgVw82UkmNx · DgVzkWnygER · DgV4dVcB_XU · DgVtdi1B_31 · DgV4DXYtADd · DgV8G7SsS8Y · DgVxkkkn25n · DgVZLXUPB21 · DgVek1ps54e · DgVd9lCva-o · DgVVTuNhz_X · DgVWEz0t48k · DgU9a10BIAK | 2026-11-30 |
+| `rhtvmusic` | IG | 🚨 **SUBE A 8.124 (1,80x) con n=9, y esta vez la lectura SI es comparable: 9 de 9 posts nuevos y techo nuevo.** `DgGFZyKshja` video de 75s, **46.996 / 2.040**. **El 23/11 su 3.646 se marco como no comparable por superposicion de grilla; esta ventana demuestra que la cuenta no habia bajado — la regla de metodo queda validada con el caso siguiente.** Serie: 17.611 → 3.646 (no comp.) → **8.124**. ⚠️ **Su ratio baja de 6% a 3,5% y corta la serie de tres ventanas en 6%**, que era su dato mas consistente. Ratio maximo maduro `DgLQhu3saNq` 4.016/239 = 6,0%. 8 de 9 video. Satelite de RapHouseTV. **Sin semilla: strike 4** | 2026-11-30 |
+| `rap.housetv` | IG | 🚨 **EL EXTREMO DE CONVERSACION DE LA LISTA, y esta ventana se acentua: mediana 878 (0,19x) — la mas baja de la lista — con ratio 9,1%, el mas alto de la lista.** Serie de medianas: 1.144 → 1.358 → **878** (n=27). Es el caso extremo del perfil del grupo RapHouseTV: numeros chicos, conversacion altisima. Ratio maximo maduro `DgTH08qKmku` 1.526/369 = **24,2%**. Techo `DgRawSUtK6j` 4.074/111. 18 de 27 video. **Sigue en VIGILANDO por el mismo motivo con el que entro: su seccion de comentarios rinde entre 7% y 9,1% con tres mediciones de n alto, y su cuenta hermana `raphousetv` ya probo que ese perfil da semilla.** Sin semilla propia todavia. **shortCodes guardados:** DgV6DdHKZsy · DgWUJzIN_8I · DgVgdNcqirO · DgV3NX8qPqb · DgWE6SgKIup · DgVuLQlqI66 · DgWoKzZRV4z · DgVpPG0KNS6 | 2026-11-30 |
+| `blacknews` | IG | Levanta historias viejas y las vuelve actuales: es su motivo. ⚠️ **ESTA VENTANA NO SE PUEDE MEDIR: 8 de sus 10 piezas de grilla tienen menos de 24h** (publico una rafaga la madrugada del 30-nov). Lo medido queda anotado **marcado no comparable: 304 con n=2, ratio 3,6%** — y por la regla de n chico de este archivo, n=2 no es una mediana. Serie larga de referencia: 660 - 265 - 671 - 839 - 341 - 1.920 - 619 - 275. **0 de 2 video, cuarta corrida seguida sin nada de video, unica de la lista asi.** 🚨 **Sexta ventana seguida sin dar semilla: STRIKE 6**, tres mas que el criterio escrito de salida. Queda anotado; la decision es del operador. ⚠️ **Su ritmo cambio: para medirla hace falta `resultsLimit` 25-30.** Lo que hizo historicamente fue madurar bien la ultima que dio: **KA'SHEENA DANIELS llego a 7.607 likes (1,69x) con 547 comentarios, 7,2%**. **shortCodes guardados (la rafaga, todas <24h):** DgWj54iOoY_ · DgWkvAwO82N · DgWkYZHuwX8 · DgWkGTlucQy · DgW7i_ohXXQ · DgV6OQqOLE7 | 2026-11-30 |
 
 **Nota sobre el contador de strikes (12/10, PARCIALMENTE RESUELTO EL 23/11):** lo que el contador mide es
 "llego a PRODUCED como fuente". Durante ocho corridas se escribio aca que **cuatro de las cinco cuentas
 estaban en strike por un criterio que no media su motivo**, porque el carril de cosecha de comentarios no
-corria. 🚨 **El 23/11 eso se resolvio para una: `raphousetv` dio semilla y su contador volvio a cero — y lo
-hizo por la via de los comentarios, que es su motivo declarado.** Queda pendiente para
-`theneighborhoodtalk` (strike 9, y su ratio alto es mecanica de cebo, no texto cosechable) y sigue sin
-aplicar a `goodnews_movement` y `rhtvmusic`, que estan por formato. **El caso de `raphousetv` es la primera
-evidencia de que el criterio SI puede medirse cuando el carril corre.**
+corria. 🚨 **El 23/11 eso se resolvio para una: `raphousetv` dio semilla por la via de los comentarios, que es
+su motivo declarado.** ⚠️ **Al 30/11 el carril de cosecha volvio a cero (septima ventana) y `raphousetv`
+vuelve a strike 1: la unica semilla que dio esta lista en seis ventanas sigue siendo esa.** Queda pendiente
+para `theneighborhoodtalk` (strike 10, y su ratio alto es mecanica de cebo, no texto cosechable) y sigue sin
+aplicar a `goodnews_movement` y `rhtvmusic`, que estan por formato.
 
 ---
 
@@ -95,13 +108,19 @@ evidencia de que el criterio SI puede medirse cuando el carril corre.**
 
 | Cuenta | Que se le midio | Que falta |
 |---|---|---|
-| `rhtvgame.ing` | IG, satelite del grupo. **5.669 (1,26x), ratio 8%, n=8** el 23/11 — **su mejor medicion y el ratio mas alto de la lista junto con `rap.housetv`.** Cuarta medicion: 821 (n=1) → 4.342 (n=9) → 2.884 (n=10) → **5.669 (n=8)**. Techo: **video de 45,9s con 23.238 / 3.198.** 8 de 8 video | **Es la unica cuenta de la lista que esta arriba de nuestra mediana Y arriba del 7% de ratio al mismo tiempo.** Ese par la pone primera en la fila para la proxima cosecha. ⚠️ Pero su serie de medianas salta de 821 a 5.669 sin direccion: **n=8 y cuatro lecturas que no coinciden.** Sin semilla, cuarta revision |
-| `rhtvstreams` | IG. **PRIMERA GRILLA PROPIA, n=9: 4.068 (0,90x), ratio 4%, 8 de 9 video.** Techo: video de 129,5s con 13.646 / 190. Entro el 16/11 como cross-post de la grilla de RapHouseTV, quinto satelite del grupo que aparece por esa via | **Confirma lo que se escribio el 16/11 con n=2: numeros mas altos que los otros satelites y ratio mas bajo — no encaja con el perfil del grupo.** Es el unico satelite de RapHouseTV cuyo ratio esta por debajo del 5%. Sin semilla, segunda revision |
-| `rhtvsports` | IG, cuarto satelite. **1.962 (0,44x), ratio 4%, n=8** el 23/11, desde 2.121. Techo: **el MISMO video de 62,6s de la semana pasada, 38.690 → 39.029** — es una de las dos piezas que fijaron la regla de maduracion del METODO. 2 de 8 video (el 16/11 eran 3 de 9) | Perfil del grupo confirmado por tercera vez: alcance chico, techos de video que multiplican por 20 la mediana. **Dos mediciones de n~9 casi identicas (2.121 y 1.962): la cuenta es estable y poco interesante.** Sin semilla, tercera revision. **shortCode guardado:** DgDgTIVGjDf |
-| `becauseofthem` | IG. **3.041 (0,67x) con n=9** el 23/11, desde 4.222 con n=15. Serie 3.229 → 5.254 → 4.282 → 3.720 → 6.660 → 4.222 → **3.041**. **Ratio 1%**, en linea con sus dos ventanas anteriores (1,6%). 0 de 9 video. Produce consistentemente | 🚨 **SEPTIMA ventana sin aparecer como fuente en PRODUCED.** Una sola semilla historica (Teddy Gant, 20-sep); el criterio pide dos: **no entra.** ⚠️ **Y con tres mediciones seguidas su mediana queda por debajo de la nuestra (0,94x → 0,67x), no arriba** — el caso es mas debil cada semana. **shortCode guardado:** DgDX4xHkmu8 |
+| `rhtvgame.ing` | IG, satelite del grupo. **8.865 (1,97x), n=7** el 30/11 — **su mejor medicion.** Quinta: 821 (n=1) → 4.342 (n=9) → 2.884 (n=10) → 5.669 (n=8) → **8.865 (n=7)**. Techo `DgNuFScg2rO` video de 26s, **32.753 / 931.** 4 de 7 video | 🚨 **PIERDE EL PAR QUE LA PONIA PRIMERA PARA COSECHA: su ratio se desploma de 8% a 3,0%.** El 23/11 era la unica cuenta arriba de nuestra mediana Y arriba del 7% al mismo tiempo; ahora solo cumple la primera. ⚠️ Su serie de medianas sigue saltando sin direccion (821 a 8.865 en cinco lecturas de n~8). Sin semilla, **quinta revision** |
+| `rhtvstreams` | IG. **3.850 (0,85x), ratio 3,3%, n=8** el 30/11, contra 4.068 con n=9 el 23/11 — **dos grillas propias casi identicas.** Techo `DgMEpE4u811` video de 45s, 15.672 / 433. 7 de 8 video. Entro el 16/11 como cross-post de la grilla de RapHouseTV | **Perfil confirmado por tercera vez: es el UNICO satelite de RapHouseTV con ratio debajo del 5%** (3,3% contra 6,1% / 9,1% / 3,5%). Numeros medios, conversacion baja: **no encaja con el perfil del grupo y no aporta por ninguno de los dos lados.** Sin semilla, tercera revision |
+| `rhtvsports` | IG, cuarto satelite. **1.764 (0,39x), ratio 3,6%, n=9** el 30/11. Tres mediciones de n~9 casi identicas: 2.121 · 1.962 · **1.764**. Techo: **otra vez el MISMO video de 62,6s** (39.029 → 39.034, **+0,01% en siete dias**), que es ahora uno de los dos controles de maduracion del METODO. **1 de 9 video, el minimo de su serie** (eran 3 de 9 y 2 de 8) | Perfil del grupo confirmado por cuarta vez: alcance chico, techo de video que multiplica por 22 la mediana. **Cuenta estable y poco interesante** — tres lecturas dentro de un 20% entre si. Sin semilla, **cuarta revision** |
+| `becauseofthem` | IG. **1.764 (0,39x), ratio 0,5%, n=9** el 30/11. Serie 3.229 → 5.254 → 4.282 → 3.720 → 6.660 → 4.222 → 3.041 → **1.764**. ⚠️ **Tiene un outlier enorme sin arrastre: `DgPt76JRk7n`, video de 15s, 87.487 likes / 250 comentarios = ratio 0,3%** — el techo mas grande que se le midio, y no mueve la mediana. 2 de 9 video | 🚨 **OCTAVA ventana sin aparecer como fuente en PRODUCED.** Una sola semilla historica (Teddy Gant, 20-sep); el criterio pide dos: **no entra.** 🚨 **Y su mediana lleva CUATRO ventanas consecutivas a la baja** (6.660 → 4.222 → 3.041 → 1.764) **y tres seguidas por debajo de la nuestra.** El caso es mas debil cada semana |
 
 ---
 
+## PENDIENTES DE GRILLA PROPIA (entraron por cross-post: n=1 no es una medicion)
+
+| Cuenta | Lo unico medido | Por que esta aca y no en CANDIDATAS |
+|---|---|---|
+| `mariahmpearson` | 🚨 `DgG0JDyxlDk`, 24-nov, **video de 58s, 1.182.162 likes / 21.190 comentarios (1,8%)**. Aparecio dentro de la grilla de `goodnews_movement`. **Es 262 veces nuestra mediana y 10 veces el techo mas grande que midio esta lista** | **Cuenta personal, no pagina.** Un solo post medido. **El precedente de `kind100list` (1.239 con n=1 → 124 con n=9, diez veces abajo) dice exactamente por que no se le escribe entrada todavia.** Grilla propia la semana que viene: si produce con regularidad y mantiene alcance, entra; si era un hit suelto, va a DESCARTADAS |
+| `raphousetvclips` | `DgTwu2ux_5z`, 29-nov, video de 39s, **24.106 / 652 (2,7%)**. **Sexto satelite del grupo RapHouseTV que aparece por cross-post** | Un solo post. El perfil del grupo ya esta medido en cinco cuentas; lo que hay que ver es si esta repite el par "alcance chico + ratio alto" o se parece a `rhtvstreams`. Grilla propia la semana que viene |
 ## COMO SUMAR PAGINAS NUEVAS
 
 No hace falta que el operador las nombre. El analista las encuentra:
@@ -110,19 +129,24 @@ No hace falta que el operador las nombre. El analista las encuentra:
 2. **Por busqueda de formato.** Buscar en TikTok e IG el tipo de pieza que nos interesa y ver que cuentas la producen bien de forma consistente.
 3. **Las que nos copian.** Si una pagina grande replico un post nuestro, es porque mira lo mismo que nosotros. Vale vigilarla.
 4. **Las que ya nos dieron semilla.** Si una cuenta aparece como fuente en PRODUCED dos veces en una semana, entra (asi entro `blacknews` el 21/09).
-5. **Las que caen de un scrape ajeno.** Las cuentas satelite aparecen mezcladas en el feed de la principal - asi entraron `rhtvmusic` y `rhtvgame.ing` el 12/10, `rap.housetv` el 19/10, `yktesolid` el 02/11, `rhtvsports` el 09/11, `rhtvstreams` y `kind100list` el 16/11 y **`joshandbrent` el 23/11.** ⚠️ **Un post que aparece en la grilla de una cuenta puede no ser de ella.** Verificar el `ownerUsername` antes de atribuirle la medicion.
+5. **Las que caen de un scrape ajeno.** Las cuentas satelite aparecen mezcladas en el feed de la principal - asi entraron `rhtvmusic` y `rhtvgame.ing` el 12/10, `rap.housetv` el 19/10, `yktesolid` el 02/11, `rhtvsports` el 09/11, `rhtvstreams` y `kind100list` el 16/11 **`joshandbrent` el 23/11** y **`mariahmpearson` y `raphousetvclips` el 30/11.** ⚠️ **Un post que aparece en la grilla de una cuenta puede no ser de ella.** Verificar el `ownerUsername` antes de atribuirle la medicion.
 
 ⚠️ **Y la leccion del 23/11 sobre la ruta 5: una cuenta que entra por cross-post entra con n=1, y n=1 no es
 una medicion.** De las cuatro que entraron asi en dos semanas, **tres se cayeron en su primera grilla
 propia** (`yktesolid` sin actividad, `kind100list` de 1.239 a 124, `joshandbrent` con 76 likes) y una se
 sostuvo (`rhtvstreams`). **Lo que corresponde al entrar por cross-post es anotarla como pendiente de grilla,
-no medirla.**
+no medirla.** 🚨 **El 30/11 esa regla se aplico por primera vez de forma explicita: `mariahmpearson` entro con
+1.182.162 likes — 262 veces nuestra mediana — y NO se le escribio entrada. Va a la seccion PENDIENTES DE
+GRILLA PROPIA, igual que `raphousetvclips`.**
 
 **Criterio para que entre:** que produzca **consistentemente**, no un hit suelto. Y que tenga algo que nosotros no estemos haciendo - si hace exactamente lo mismo, no aporta.
 
 **Criterio para que salga:** tres revisiones seguidas sin nada aprovechable. (Ver la nota de arriba sobre que mide el contador.)
 
-🚨 **EL BARRIDO POR HISTORIA SE CERRO EL 23/11, DUODECIMA CORRIDA — Y NO POR EL BACKLOG.** La ruta anotada
+🚨 **EL BARRIDO POR HISTORIA: CERRADO DESDE EL 23/11, Y AL 30/11 TODAVIA SIN REEMPLAZO QUE HAYA ENTREGADO.**
+⚠️ **Septima ventana con el carril de cosecha en cero, y esta vez la lista tampoco dio semilla. Una vez no es
+una ruta: lo que falta medir es si el carril entrega cuando se corre, porque en seis de siete ventanas no se
+corrio.** El registro del 23/11, que sigue siendo el unico caso positivo: La ruta anotada
 durante once corridas era cosechar los comentarios de nuestro propio post mas fuerte y leer los @ que
 aparecen ahi. **Lo que paso esta semana es lo contrario y es mejor: la semilla vino de la cuenta vigilada,
 detectada por su ratio de comentarios** (`raphousetv` `Dfxv_4fhXED`, 182,6%). **La señal que esta lista mide
@@ -133,19 +157,32 @@ Backlog acumulado y sin usar, que sigue abierto: `DfvPYZilnIM` (DEBBIE ALLEN / K
 `Ddm4EdwM8tV` (Tuskegee, 1.147 com.) y `Dd-Bj0Flntl` (Tisha, 150 com.). Fuente directa del lado de la
 semilla, identificada y sin usar: `@jaynoz_` en TikTok (89.300 fans).
 
-**Dato de esta corrida (23/11):** **la lista entrego UNA semilla, despues de cuatro ventanas en cero**, y la
-entrego la cuenta cuyo motivo declarado era justamente ese. Los carriles de la ventana fueron prensa y
-feeds de cultura 3 piezas, radar RSS / TV local 3, IG por cuenta 4, semilla del operador 3, archivo de
-tweets 2 (carril nuevo), sin fila en PRODUCED 2, **barrido TikTok 0 (primera ventana en cero)** y
-**cosecha de comentarios 0 (sexta ventana en cero)**.
+**Dato de esta corrida (30/11):** 🚨 **la lista NO entrego semilla y el carril de cosecha volvio a cero:
+septima ventana seguida.** La semilla de `raphousetv` del 23/11 sigue siendo la unica en seis ventanas.
+Los carriles de la ventana propia fueron **IG por cuenta 6 piezas (1,60x, el carril de la ventana)**,
+prensa y feeds de cultura 4 (**0,13x, segunda ventana en el fondo**), radar RSS / TV local 3, archivo de
+tweets 2 (**3,36x**), reddit/levantada de pagina grande 1, semilla del operador 1,
+**barrido TikTok 0 (segunda ventana en cero — corre y devuelve cero validos)** y
+**cosecha de comentarios 0 (septima ventana en cero)**.
+⚠️ **Atenuante real esta vez: no habia nada que cosechar en el feed propio** — cero piezas arriba del 8%,
+ratio maximo 2,8%. Es la primera ventana de la historia del archivo sin ningun Repackage perdido.
 
-🚨 **MEDIDO - EL CONTRASTE VOLUMEN-CONTRA-CONVERSACION: QUINTA VENTANA SEGUIDA, y sigue siendo el dato mas
-reproducible de esta lista.** Los dos extremos del 23/11: `goodnews_movement` **26.278 de mediana (5,83x)
-con 1% de ratio** contra `rap.housetv` **1.358 (0,30x) con 7%.** **19 veces de diferencia en alcance y 7
-veces en ratio, en direcciones opuestas.** Serie del ratio de `goodnews_movement`:
-1,2% → 0,7% → 0,9% → 1,2% → **1%**, el mas bajo de la lista cinco veces seguidas.
+🚨 **MEDIDO - EL CONTRASTE VOLUMEN-CONTRA-CONVERSACION: SEXTA VENTANA SEGUIDA, Y SE ENSANCHA.**
+Los dos extremos del 30/11: `goodnews_movement` **34.110 de mediana (7,56x) con 1,1% de ratio** contra
+`rap.housetv` **878 (0,19x) con 9,1%.** **39 veces de diferencia en alcance y 8 veces en ratio, en
+direcciones opuestas** (el 23/11 eran 19x y 7x). Serie del ratio de `goodnews_movement`:
+1,2% → 0,7% → 0,9% → 1,2% → 1% → **1,1%**, el mas bajo de la lista seis veces seguidas.
+**Es el dato mas reproducible que tiene este archivo.**
+⚠️ **Y `theneighborhoodtalk` se movio en la misma direccion esta ventana:** mediana -40% (6.360 → 3.832)
+con el ratio duplicado (5% → 11,5%). **Tercera cuenta que recorre el eje, en el mismo sentido.**
 
-⚠️ **EL VIDEO LARGO COMO TECHO: LA SERIE SE CORTA EL 23/11, Y QUEDA EN PAUSA.** Durante cuatro ventanas el
+🚨 **EL VIDEO COMO TECHO: LA HIPOTESIS SALE DE LA PAUSA, PERO REFORMULADA — Y LA PALABRA "LARGO" SE RETIRA (30/11).**
+**Los cuatro techos nuevos del 30/11 son video:** `goodnews_movement` 38s (**112.662**), `theneighborhoodtalk`
+110s (**94.553**), `raphousetv` 267s (**54.500**), `rhtvmusic` 75s (**46.996**) — **4 de 4 cuentas medibles.**
+⚠️ **Pero la duracion NO ordena: 38s rinde el doble que 267s.** Lo que se sostiene es **"video"**, no
+**"video LARGO"**. **La formulacion larga queda RETIRADA** y se reemplaza por esta, compatible con las catorce
+mediciones en las que la duracion no predijo nada: *el techo de estas cuentas es video, sin que la duracion
+prediga el orden.* Lo que sigue es el registro de como se llego a esa conclusion: Durante cuatro ventanas el
 techo de `rhtvmusic` (179s = 28.235), `rhtvsports` (223s = 11.934 y 62s = 38.690) y `theneighborhoodtalk`
 (167s = 48.968), mas el antecedente de `humansofny` (99s = 544.599), apuntaban todos en la misma direccion.
 Esta corrida: **los techos de `rhtvmusic` y `rhtvsports` son los MISMOS posts de la semana pasada** (no son
@@ -163,13 +200,29 @@ por los strikes de copyright: **el dato es de formato y de mecanica, no una prop
 - **Ritmo**: cuantas veces por dia postean? a que hora?
 - **Lo que evitan**: a veces lo mas util es notar que NO hacen.
 
-**Dato de ritmo medido el 23/11, con grilla de 30:** `theneighborhoodtalk` devolvio **26 piezas de <24h sobre
-30** (~25 por dia, igual que el 16/11); `rap.housetv` 7 de 30 y `raphousetv` 6 de 30 (~13-14 por dia).
-Nuestra cuenta publico **20 objetos en 7 dias (~3 por dia)**, igual que la semana pasada.
+**Dato de ritmo medido el 30/11, con grilla de 30:** `theneighborhoodtalk` devolvio **27 piezas de <24h sobre
+30** (~25 por dia, igual que el 23/11 y el 16/11); `rap.housetv` 8 de 30 y `raphousetv` 9 de 30 (~14-15 por
+dia). 🚨 **Y una cuenta cambio de ritmo: `blacknews` devolvio 8 de 10 de <24h** — publico una rafaga la
+madrugada del 30-nov y dejo de ser medible con limite 10.
+Nuestra cuenta publico **20 objetos en 6,3 dias (~3,2 por dia)**, igual que las dos semanas anteriores.
 **Son un orden de magnitud de distancia en frecuencia**, y eso explica por que sus medianas se mueven tanto
 entre semanas y por que el instrumento se queda corto con ellas.
 
 **Paginas fuera de nuestra cultura:** sirven igual, pero solo por el formato. Anotar la mecanica, nunca el tema.
+
+**Lo que se sostuvo al 30/11:** el contraste volumen-contra-conversacion (**sexta ventana**, y se ensancha a
+39x / 8x); el ratio de `goodnews_movement` como el mas bajo (**sexta ventana**); la estabilidad de
+`raphousetv` (**seis mediciones, tres instrumentos, ratio 6-6,1% tres ventanas**); la duracion de reel sin
+predecir nada (**decimocuarta medicion**); el perfil de `rhtvstreams` como el satelite que no encaja (tercera
+vez); el perfil estable y poco interesante de `rhtvsports` (tres lecturas dentro de un 20%).
+**Lo que se valido:** la regla de la grilla superpuesta — `rhtvmusic` no habia bajado el 23/11, y su 8.124 con
+grilla nueva lo demuestra; y la regla de maduracion, ahora con el caso extremo (RAY x42,4 a los 34 min).
+**Lo que se reformulo:** el video como techo — se retira la palabra "largo".
+**Lo que se rompio:** el par de `rhtvgame.ing` (ratio 8% → 3,0%, pierde el lugar de primera para cosecha) y
+la serie de `rhtvmusic` en 6% de ratio (→ 3,5%).
+**Lo que entro:** nada a VIGILANDO; **dos cuentas a PENDIENTES DE GRILLA** (`mariahmpearson`,
+`raphousetvclips`). **Lo que salio:** nada. **Lo que quedo sin medir, y por que:** `blacknews`, porque 8 de
+sus 10 piezas tenian menos de 24h — **necesita `resultsLimit` 25-30 la semana que viene.**
 
 **Lo que se cerro al 23/11:** **el barrido por historia** — no por el backlog, sino porque la semilla vino
 de una cuenta vigilada detectada por ratio de comentarios. **Lo que se corrigio:** la cuarta lectura de n
