@@ -4208,3 +4208,12 @@ Dos rutas que esta corrida probó y conviene reusar:
    al OCR **no hay que copiar las `displayUrl` firmadas al prompt**: un `cheerio-scraper` lee el dataset del
    scrape por su URL firmada, arma el `image_urls` y **lanza el run del OCR con su propio `APIFY_TOKEN`**.
    **Cero transcripción, cero riesgo de error de copia.** Probado en esta corrida con 7 tapas.
+
+⚠️ 🚨 **Y UNA TRAMPA MÁS DE ESTA MISMA CORRIDA, LA TERCERA, QUE HAY QUE DEJAR ESCRITA: `raw.githubusercontent.com`
+ESTÁ CACHEADO Y NO SIRVE PARA VERIFICAR LA PROPIA ESCRITURA.** Después de los dos PUT exitosos (la API devolvió
+los SHA de commit `98d78a65` y `09ecf143`), `raw` seguía sirviendo **las versiones viejas**: 300.190 y 29.490
+bytes, sin el bloque nuevo. **Leído sólo con `raw`, el veredicto habría sido "la escritura falló" — y era falso.**
+✅ **La verificación válida es `git fetch` + `git cat-file -s` / `git show origin/main:ARCHIVO`,** que no pasa por
+ese caché: ahí los dos archivos aparecieron en 343.554 y 41.176 bytes e **idénticos byte a byte** a lo generado.
+**Resumen de la ruta correcta en una sesión programada: leer con `raw` (gratis), escribir con un run de Apify,
+verificar con `git`. Las tres patas distintas, y ninguna de las tres sirve para las otras dos.**
