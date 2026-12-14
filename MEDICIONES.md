@@ -4217,3 +4217,277 @@ bytes, sin el bloque nuevo. **Leído sólo con `raw`, el veredicto habría sido 
 ese caché: ahí los dos archivos aparecieron en 343.554 y 41.176 bytes e **idénticos byte a byte** a lo generado.
 **Resumen de la ruta correcta en una sesión programada: leer con `raw` (gratis), escribir con un run de Apify,
 verificar con `git`. Las tres patas distintas, y ninguna de las tres sirve para las otras dos.**
+
+---
+
+## CORRIDA 2026-12-14 (12:02 UTC) — corrida semanal
+
+**Ventana:** 7-dic 12:02Z al 14-dic 12:02Z. 20 objetos scrapeados, **13 piezas maduras (>=24h)**, de las
+cuales una es cross-post de animación de `HustlersNTheHoodTv` (`DgtKxd-hEx8` 17.234/324 · 1,9% · 275.114
+reproducciones) → **12 piezas editoriales.** Ocultas contadas como flop.
+Fuera del cálculo por <24h: `Dg5Cx3kFp20` (22,0h · 3.331/202 · **6,1%**) · `Dg5TqKJhIdG` (19,6h · OCULTOS/7) ·
+`Dg5r-WskoUE` (16,0h · 2.131/192 · **9,0%**) · `Dg59-3Uux37` (13,4h · 1.101/12) · `Dg6LH6zlgPp` (11,5h · OCULTOS/36).
+**Títulos: 7 de 12 de PRODUCED.md + 5 por OCR** (`s-r/google-lens-ocr`, dos corridas de 7 y 6 tapas, ~8 centavos).
+
+### TABLA DE PIEZAS
+
+| # | estructura | carril de origen | título (tal como salió en la tapa) | car | likes | com. | ratio | x4.510 |
+|---|---|---|---|---|---|---|---|---|
+| 1 | carrusel de conversación | **sin fila en PRODUCED** | MEN WERE ASKED WHAT IT'S REALLY LIKE BEING MARRIED TO A BLACK WOMAN, AND THE HUSBANDS DIDN'T HOLD BACK *(OCR)* | 102 | **76.778** | **3.629** | 4,7% | **17,03x** |
+| 2 | carrusel 2 | TV local (News5 + Cleveland19) | AN 8-YEAR-OLD SAW KIDS PASSING A LOADED G*N AROUND HER SCHOOL LUNCHROOM. SHE WARNED AN ADULT AND GOT TOLD TO SIT DOWN, SO SHE YELLED UNTIL A TEACHER STEPPED IN AND GRABBED IT. NOBODY GOT HURT, AND THE CAVS JUST HONORED HER AT HALFTIME *(v3)* | 234 | **55.111** | 1.276 | 2,3% | **12,22x** |
+| 3 | carrusel 7 | TV local (Google News 95 sitios) | A MOM LIVED IN HER CAR WITH HER KIDS FOR MONTHS WHILE DRIVING DOORDASH. HER NEW APARTMENT WAS EMPTY, AND ALL SHE ASKED FOR WAS BEDS FOR THE KIDS. VOLUNTEERS FURNISHED THE WHOLE PLACE, HER ROOM TOO. *(v2)* | 197 | **10.029** | 327 | 3,3% | **2,22x** |
+| 4 | imagen única (quote) | **sin fila en PRODUCED** | NIPSEY ONCE SAID WORK WITH WHAT YOU GOT. LEVEL UP WHEN YOU CAN. JUST DON'T STOP WORKING. *(OCR)* | 88 | 3.580 | 19 | 0,5% | 0,79x |
+| 5 | carrusel | TV local (WGAL, York County PA) | A DAYCARE TEACHER THREW HERSELF IN FRONT OF A CAR TO SAVE HER CLASS. ON THE STRETCHER WITH BROKEN BONES, HER FIRST WORDS WERE: "GET THE KIDS." *(v4)* | 142 | 2.330 | 33 | 1,4% | 0,52x |
+| 6 | carrusel de conversación | **sin fila en PRODUCED** | A MOM IN GEORGIA CALLED THE POLICE ON HER 8-YEAR-OLD AFTER HE TOOK HIS DAD'S LIGHTER AND STARTED A FIRE IN THE WOODS BY THEIR HOUSE. SHE SAID, 'I JUST WANT HIM TO LEARN.' *(OCR)* | 170 | 1.785 | 162 | **9,1%** | 0,40x |
+| 7 | imagen única | **sin fila en PRODUCED** | ANTHONY JOSHUA WAS IN TRAINING CAMP WHEN HIS DAUGHTER WAS BORN AND CHOSE NOT TO MEET HER UNTIL AFTER HE FOUGHT TYSON FURY. HE WON, ASKED FOR FORGIVENESS AND SAID 'I HAD TO GET THE JOB DONE.' *(OCR)* | 190 | OCULTOS | **140** | - | flop |
+| 8 | carrusel | prensa (Google News 209 sitios) | ROSCOE'S CHICKEN AND WAFFLES SHUT DOWN EVERY LOCATION AFTER 51 YEARS WITH A FEW HOURS' NOTICE, RIGHT BEFORE CHRISTMAS. WORKERS SAY THEY'RE STILL OWED $1,200 TO $1,500 IN TIPS. | 175 | OCULTOS | 52 | - | flop |
+| 9 | carrusel 4 | operador (famoso) | KANDI BURRUSS REVEALED SHE SPENDS OVER $300K A YEAR ON OTHER PEOPLE'S BILLS. THEN THE ONES WHO ARE THE BANK OF THEIR OWN FAMILY STARTED TELLING THEIR STORIES. *(v2)* | 158 | OCULTOS | 18 | - | flop |
+| 10 | carrusel de conversación | **sin fila en PRODUCED** | A MAN FROM JAPAN COMPARED WHAT HAPPENS WHEN YOU SAY SOMETHING WRONG IN JAPAN VERSUS IN TEXAS, AFTER A RUN-IN WITH A LOCAL MECHANIC, AND THE INTERNET HAD A LOT TO SAY *(OCR)* | 165 | OCULTOS | 16 | - | flop |
+| 11 | carrusel 3 | IG por cuenta (`morganstateu`) + prensa | A 10-YEAR-OLD SAVED 20% OF HIS ALLOWANCE FOR TWO YEARS AND GAVE IT TO MORGAN STATE, THE HBCU HE DREAMS OF. THEN THE UNIVERSITY'S PRESIDENT SHOWED UP AT HIS DOOR WITH A LETTER OFFERING HIM A SPOT | 194 | OCULTOS | 4 | - | flop |
+| 12 | carrusel 3 | TV local (WHIO) + Good News Network | A 15-YEAR-OLD SAW HIS NEIGHBOR PINNED UNDER AN SUV, UNABLE TO EVEN YELL FOR HELP, AND SAVED HIS LIFE WITH HIS MOM AND DAD. THE 5,000-POUND TRUCK ONLY MOVED WHEN HIS MOM ROLLED UP HER SLEEVES *(v4)* | 190 | OCULTOS | 1 | - | flop |
+
+**Medianas:** visibles (6) **6.804** (1,51x) · con ocultas como flop (12) **892** (0,20x) ·
+**3 de 12 arriba de 4.510.**
+
+### 🚨 MEDIDO — SEIS OCULTAS DE 12 (50%): EL MÁXIMO DE LA SERIE, Y TERCERA VENTANA SEGUIDA EN EL MÁXIMO
+
+Serie de ocultas: 30/11 **6 de 18 (33%)** · 07/12 **5 de 15 (33%)** · **14/12 6 de 12 (50%).**
+**Tres ventanas seguidas en o por encima del 33%, y ésta rompe el techo de la serie.** MEDIDO.
+⚠️ Y el dato que lo acompaña: **el denominador cayó de 18 a 15 a 12.** Se publicó menos y se ocultó más, así
+que el 50% es mitad numerador y mitad denominador. Se anota así para que no se lea como un salto puro de flops.
+
+### 🚨 MEDIDO — LA MEDIANA: LA VISIBLE AGUANTA EL ESCALÓN ALTO, LA REAL SE DESPLOMA
+
+**Serie semanal (visible / todas):** 26/10 4.307 · 02/11 4.294 · 16/11 3.139 / 2.560 · 23/11 2.189 / 1.866 ·
+30/11 8.942 / 4.640 · 07/12 7.894 / 3.153 · **14/12 6.804 / 892.**
+
+**La visible cae 14% (tercera baja consecutiva) pero sigue tercera de la serie. La de todas cae 72% y es la
+peor de las siete ventanas.** La causa mecánica es la de arriba: con 6 ocultas de 12, la mediana con ocultas
+cae al escalón de los ceros. **MEDIDO.**
+⚠️ **Y el escalón alto de la visible descansa en menos piezas cada semana:** 30/11 en dos outliers, 07/12 en
+uno, **14/12 en uno (17,03x).** Sacando el techo, la mediana visible de las cinco restantes es **2.330
+(0,52x)** — contra 4.558 (1,01x) el 07/12. **Tercera ventana seguida en que el escalón se adelgaza. Se anota
+la dirección, no una conclusión: tres puntos no son una tendencia de este archivo.**
+
+### 🚨 MEDIDO — EL PAR TECHO/PISO SE DA VUELTA ENTERO, Y LA VARIABLE QUE CAMBIÓ NO ES LA REDACCIÓN
+
+Décima corrida de esta hipótesis. Par de esta ventana: **MEN / MARRIED TO A BLACK WOMAN (17,03x)** contra
+**RAYLAN DRAKE (flop, 1 comentario, el piso absoluto)**.
+
+| | MARRIED (**17,03x**) | RAYLAN DRAKE (**flop**) |
+|---|---|---|
+| quién era la persona | ❌ **"MEN", colectivo, nadie nombrado** | ✅ "A 15-YEAR-OLD" + "HIS NEIGHBOR" |
+| qué eligió / qué le pasó | ❌ **no hay elección ni hecho** | ✅ lo vio y lo sacó |
+| qué se pagó / el obstáculo | ❌ **nada en juego** | ✅ atrapado, sin poder gritar, 5.000 libras |
+| cómo terminó | ❌ **no hay desenlace** | ✅ se movió cuando la madre se arremangó |
+| **emoción en la PRIMERA oración** | ❌ **la primera oración es una pregunta** | ✅ **un hombre aplastado que no puede gritar** |
+| **causa pegada a la reacción** | n/a — no hay reacción que explicar | ✅ |
+| cierra en consecuencia o gratitud | ❌ **cierra en meta ("didn't hold back")** | ✅ cierra en el detalle que resolvió |
+
+🚨 **Las SIETE líneas se dan vuelta: el techo no cumple ninguna y el piso las cumple todas.** Es la primera
+vez en diez corridas que el par invierte el cuadro entero, y **rompe la lectura de las dos corridas
+anteriores**, donde *emoción en la primera oración* y *causa pegada* separaban limpio (pares REGGIE/DUNN el
+30/11 y STATION 5 / 50 CENT el 07/12).
+
+✅ 🚨 **Y la variable que cambió en este par está identificada, declarada y no es la redacción: el ENCAJE
+CULTURAL.** PRODUCED lo anota el 08-dic con las palabras del operador sobre RAYLAN —*"fue un fracaso,
+absolutely flop"*, *"rescate de vecinos blancos sin hustle ni cultura, sin famoso/poderoso"*—, y el techo es
+una pieza cuyo tema está en el centro de la cultura de la cuenta. **Un título que cumple las siete líneas
+quedó en el piso y uno que no cumple ninguna fue el techo de la ventana: en este par la redacción no es la
+variable que explica la separación. MEDIDO, n=1 par.**
+⚠️ **Lo que esto NO dice:** no dice que las siete líneas no sirvan — las nueve corridas anteriores las
+midieron en pares donde el encaje no variaba. Dice que **cuando el encaje cambia entre las dos piezas del
+par, el cuadro de redacción no tiene poder de separación.** Hace falta otro par con encaje variable para
+saber si se reproduce.
+
+### 🚨 MEDIDO — LAS CUATRO LÍNEAS EMOCIONALES FUNCIONAN COMO FILTRO DE PISO, NO COMO PREDICTOR DE TECHO
+
+Separado del par, sobre las 11 piezas de noticia (se excluye el quote card):
+
+| | cumple las 4 líneas | falla 2 o más |
+|---|---|---|
+| piezas | 5 (CHERISH · ANIYAH · ZIPPORAH · JOSHUA · POLICE) | 5 (MARRIED · ROSCOE · KANDI · JAPAN · XAVIER) |
+| visibles / ocultas | 4 visibles / 1 oculta | 1 visible / 4 ocultas |
+| mediana del grupo | **2.330** | **OCULTOS (0)** |
+
+- ✅ **Por el lado del piso el corte separa: 4 de las 5 que fallan dos o más líneas están ocultas.** Las cuatro
+  fallan la misma combinación — **emoción ausente de la primera oración + apertura que no es una persona**
+  (una pregunta, una institución, un nombre famoso con cifra, una comparación de países).
+- ❌ **Por el lado del techo no separa: la única visible del grupo que falla es el techo de la ventana
+  (17,03x), y el grupo que cumple tiene su mejor pieza en 12,22x y su mediana en 0,52x.**
+- **Formulación de esta ventana: cumplir las cuatro líneas no saca del piso; fallarlas deja ahí.** Es más
+  débil y más honesta que "las cuatro líneas predicen el resultado". **Décima corrida.**
+⚠️ **La clasificación "cumple / falla" es del analista, pieza por pieza, con n=11** — la misma objeción que
+retiró el corte del obstáculo el 07/12. **Se anota con esa salvedad y no se promueve a corte estable.**
+
+### MEDIDO — EL LARGO: DECIMOTERCERA CORRIDA SIN SEPARAR, Y CON UNA FORMA NUEVA
+
+Techos: **102** y **234** caracteres. Las seis ocultas: **158 · 165 · 170 · 175 · 190 · 190 · 194.**
+🚨 **Los dos techos están en los dos extremos y las ocultas se agrupan en una banda de 36 caracteres en el
+medio.** Con n=12 esto no sostiene nada — **se anota como forma curiosa, no como hallazgo**, y el largo sigue
+retirado del reporte semanal desde el 07/12.
+
+### 🚨 MEDIDO — LA SATURACIÓN DE CARRIL: SEXTO Y SÉPTIMO PAR, Y UNO ESTÁ CONFUNDIDO
+
+Tema "alguien salvó a alguien", tres piezas en seis días, en orden de publicación:
+**CHERISH 7-dic (12,22x) → RAYLAN 8-dic (OCULTA) → ZIPPORAH 10-dic (0,52x).**
+
+**La firma es la de los cinco pares anteriores: la primera del carril rinde y las siguientes se derrumban.**
+Con éste van **siete pares en tres ventanas, siempre el mismo signo. MEDIDO.**
+⚠️ **Pero el segundo término está confundido:** RAYLAN tiene una causa declarada aparte (el encaje, arriba),
+así que **ese par no es limpio.** El par limpio es **CHERISH → ZIPPORAH** (12,22x → 0,52x, dos días de
+distancia, las dos de TV local, las dos con los cuatro beats). **Se cuenta uno limpio y uno confundido, no dos.**
+
+### 🚨 MEDIDO — CARRILES DE ORIGEN: EL BARRIDO DE TIKTOK DESAPARECE DE LA VENTANA
+
+| carril | n | mediana | x4.510 |
+|---|---|---|---|
+| **TV local** | **4** | **6.180** | **1,37x** |
+| **sin fila en PRODUCED** | **5** | **1.785** | **0,40x** |
+| prensa y feeds de cultura | 1 | OCULTOS | 0,00x |
+| IG por cuenta | 1 | OCULTOS | 0,00x |
+| operador (famoso) | 1 | OCULTOS | 0,00x |
+| **barrido TikTok** | **0** | — | **CARRIL AUSENTE** |
+
+- 🚨 **TV local es el único carril con n medible y queda arriba de la mediana histórica: 4 piezas, 6.180
+  (1,37x), y dos de los tres techos registrados salen de ahí** (CHERISH 12,22x y ANIYAH 2,22x). **Es la
+  primera ventana de la serie en que TV local sostiene sola el lado registrado del feed. MEDIDO, n=4.**
+- 🚨 **El barrido de TikTok no aportó ninguna pieza publicada en siete días.** Serie de su n: 30/11 — ·
+  07/12 1 (AVANT, 0,55x) · **14/12 0.** **Dos ventanas seguidas en 0 o 1.** PRODUCED registra que el carril
+  SÍ se corrió (radares del 8, 9, 10 y 11-dic, con 24 hashtags + 12 frases y cientos de resultados): **corrió
+  y no pasó el filtro, que es distinto de no haber corrido.** Se anota el hecho con su evidencia.
+- ⚠️ Los otros tres carriles tienen n=1 cada uno y las tres piezas están ocultas: **no son medianas, son
+  piezas sueltas.** Por la regla de n de este archivo no se comparan contra nada.
+
+### 🚨 REPACKAGE PERDIDOS (comentarios sobre likes)
+
+**Nuevo de esta ventana (>=8%):**
+🚨 **9,1%** https://www.instagram.com/p/Dg3er9EEkrY/ (162 com. sobre 1.785 likes) — *A MOM IN GEORGIA CALLED
+THE POLICE ON HER 8-YEAR-OLD*. **Es además una de las cinco sin fila en PRODUCED: no se sabe de qué carril
+salió ni si alguien miró los comentarios.**
+
+**Zona de aviso (4% a 8%):** **MARRIED** `Dgsq8EGls08` **4,7% con 3.629 comentarios — el conteo absoluto más
+alto de la ventana y el segundo más alto del archivo.** Su ratio queda bajo sólo porque el denominador es
+enorme; **por conteo es el material más grande sin cosechar de la semana.**
+
+**Sin ratio calculable pero con conteo alto:** `Dg3AoYzS2Eq` (ANTHONY JOSHUA) **140 comentarios con los likes
+ocultos.** 🚨 **Es el cuarto caso del motor debate ya anotado en este archivo** (pocos likes, mucha
+conversación): el tema es un padre que elige no conocer a su hija recién nacida hasta después de pelear.
+**Cuarta medición, misma dirección. MEDIDO.**
+
+**Provisorios de <24h, a confirmar la semana que viene:** `Dg5r-WskoUE` **9,0%** (192/2.131) ·
+`Dg5Cx3kFp20` **6,1%** (202/3.331).
+
+**Backlog que sigue abierto y sin cosechar (DECIMOQUINTA semana), 17 piezas:**
+🚨 **STATION 5** `DgbSIpgls6f` sigue en **8,5%** (4.231 com. sobre 49.559) — señalado el 07/12, una semana más
+sin cosechar · **nueva: 9,1%** `Dg3er9EEkrY` (162) · 111,1% `Df0MvgMFryx` (1.786) · 47,2% `Df4jZF-SXvc` (881) ·
+24,8% `Df3Ca2qg5Ql` (375) · 24,6% `DfvPYZilnIM` (610) · 22,3% `DfDh8DqhyLf` (173) · 41,6% `DdSbiD0jFFX` (1.437) ·
+20,1% `DeWwTANhnLc` (497) · 18,4% `DdMPk0QSj54` (536) · 15,1% `DdT5U7TspEo` (747) · 12,3% `DdJqGZ4lhrs` (2.909) ·
+11,7% `Df0Do8JFq52` (84) · 10,7% `Df20OcYhKXB` (56) · 9,7% `Dcv05SElg-K` (3.720) · 8,1% `Dc9EcTxMl2p` (276) ·
+7,5% `DenPSATFoa_` (547).
+
+### 🚨 MEDIDO — MADURACIÓN, Y UN CASO QUE PONE EN DUDA EL CENTINELA DE LOS LIKES OCULTOS
+
+| pieza | 07/12 | 14/12 | multiplicador | edad al medir el 07/12 |
+|---|---|---|---|---|
+| ANDREW HAYES `DgnE9S6lpKd` | 1.731 | **2.227** | **×1,29** | 21,5h |
+| STATION 5 `DgbSIpgls6f` | 47.710 | **49.559** | **×1,04** | ~5,5 días (ya madura) |
+| **KHADIJAH / JSU** `DgoLxMeltjP` | **OCULTOS** | **3.428** | **se dio vuelta** | 11,2h |
+
+- ✅ **ANDREW HAYES reproduce la regla por cuarta vez:** medida a 21,5h creció ×1,29, en línea con el ×1,23 de
+  la cajera (22,0h) y el ×1,42 de Prince (21,7h). **La banda de ~×1,2 a ×1,4 para mediciones de ~21-22h
+  queda con cuatro casos. MEDIDO.**
+- ✅ **STATION 5 confirma lo del 07/12 sobre los outliers grandes:** +3,9% en siete días ya madura, contra
+  +0,01% a +0,27% de las piezas normales. **Y `mariahmpearson` `DgG0JDyxlDk` pasó de 1.310.016 a 1.409.008
+  (+7,6%), tercera semana seguida creciendo.** **n=3 piezas de escala extrema, las tres siguen creciendo a la
+  semana. MEDIDO.**
+- 🚨 **Y EL CASO QUE HAY QUE DEJAR ESCRITO: KHADIJAH / JSU LEYÓ `OCULTOS` A LAS 11,2h Y HOY LEE 3.428.**
+  El 07/12 quedó fuera del cálculo por <24h, no clasificada como flop, **así que no contaminó aquella
+  mediana.** Pero el hecho es nuevo para este archivo: **un `likesCount: -1` sobre una pieza joven no fue un
+  flop, fue un valor que después apareció.** Puede ser que el operador la haya des-ocultado o que el
+  centinela sea poco fiable a esa edad; **con los datos de esta corrida no se puede distinguir cuál.**
+  ⚠️ **POSIBLE DESPLAZAMIENTO — hace falta otra semana.** Las seis ocultas de esta ventana tienen todas
+  >=24h, así que **la lectura de esta corrida no cambia**, pero conviene guardar sus shortCodes y volver a
+  medirlas: si alguna aparece con número, la regla "-1 = flop" necesita una edad mínima escrita al lado.
+
+### 🚨 MEDIDO — LA CUENTA PUBLICÓ UNA PIEZA Y DESPUÉS LA BORRÓ, POR LA TAPA RECOMPUESTA CON IA
+
+PRODUCED registra el 11-dic `A RETIRAR` y después `RETIRADO` para **NOEL / ABE'S BARBERSHOP**: la madre del
+nene (`@dmoneysdaily`) escribió por DM que aceptaba el reposteo pero no que la IA le alterara la cara a su
+hijo, y el operador borró el post de IG. **Es el primer retiro por reclamo de una fuente que registra este
+archivo.** Se anota el hecho y su fecha; **qué hacer con eso es del operador.**
+
+### CHEQUEO DEL LOOP
+
+- 🚨 **CINCO PIEZAS DE 12 (42%) NO TIENEN FILA EN PRODUCED. Es el peor porcentaje de la serie**
+  (23/11 3 · 30/11 3 · 07/12 6 de 15 = 40% · **14/12 5 de 12 = 42%**). Son `Dgsq8EGls08` (MARRIED),
+  `Dg3AoYzS2Eq` (ANTHONY JOSHUA), `Dg3er9EEkrY` (MOM / POLICE), `DgvmP8Bktoz` (JAPAN / TEXAS) y
+  `DgvxYR7tvuF` (NIPSEY quote). Se buscó en todo el archivo por 'BLACK WOMAN', 'MARRIED', 'HUSBAND',
+  'JOSHUA', 'LIGHTER', 'POLICE ON HER', 'JAPAN', 'MECHANIC', 'GEORGIA' y 'NIPSEY ONCE': **cero filas de
+  producción** (el único 'NIPSEY ONCE' es otro quote, el del 30-nov sobre lealtad).
+- 🚨 **Y POR SEGUNDA VENTANA SEGUIDA, EL TECHO DEL FEED ES UNA DE LAS HUÉRFANAS.** El 07/12 fue STATION 5
+  (47.710, 10,58x); **hoy es MARRIED (76.778, 17,03x), la pieza más grande desde que este archivo mide.**
+  **No se sabe de qué carril salió, quién la eligió ni si se le miraron los 3.629 comentarios.**
+  🚨 **Dos ventanas seguidas en que el hallazgo más valioso de la corrida es el menos explotable, y las dos
+  veces la causa es administrativa, no editorial. MEDIDO, n=2.**
+- 🚨 **LAS CINCO HUÉRFANAS COMPARTEN UNA FORMA: ninguna es una noticia con protagonista.** Son tres
+  carruseles de conversación, un quote card y una pieza de famoso. **Las siete que sí tienen fila son todas
+  noticias de persona.** **Se anota el patrón, no su causa: puede ser que el formato de conversación se
+  produzca en otro chat o por otra vía que no pasa por el registro.**
+- 🚨 **EL `shortCode` DE IG SIGUE SIN ANOTARSE: DECIMOQUINTO PEDIDO.** Con cinco huérfanas, es otra vez el
+  dato que habría convertido un OCR en un join.
+- ✅ **CORRECCIONES POR ENTREGA: 19 `CORREGIDO` contra 18 `ENTREGADO` = 1,06, MUY POR DEBAJO del 1,54 del
+  07/12** y cerca del 0,88 del 30/11. ⚠️ Pero dos piezas se fueron a 7 versiones (ZIPPORAH v7) y 4 (RAYLAN
+  v4): **la media bajó, la cola larga sigue.**
+- 🚨 **PRODUCCIÓN: 12 piezas editoriales en 6 días, EL MÍNIMO DE LA SERIE DE 2026 JUNTO AL 6 del 23-nov.**
+  Serie: 14 - 7 - 12 - 13 - 11 - 12 - 14 - 6 - 14 - 16 - 19 - 17 - 18 - 15 - **12.** **Tres ventanas
+  seguidas a la baja (18 → 15 → 12).**
+- 🚨 **UNA PIEZA ATASCADA EN PRODUCED SIN PUBLICAR NI DESCARTAR: `FAT JOE / JOEY`**, marcada `EN CURSO` el
+  09-dic y sin fila posterior. El 10-dic el propio registro anota *"queda solo FAT JOE (falta la foto con
+  Joey)"*. **Cinco días parada.**
+- ✅ 🚨 **`LEARNINGS_EDITORIAL.md`: VERIFICADO OTRA VEZ CONTRA EL HISTORIAL, y esta vez por la API de commits
+  en vez del clone.** `GET /repos/.../commits?path=LEARNINGS_EDITORIAL.md` devuelve como último commit
+  **`7aea5552`, del 31-ago-2026** (*"analista 31-08-2026: 11 entradas medidas sobre 14 posts"*).
+  **Tres meses y medio sin una sola escritura: la decisión del operador del 28-ago se sigue cumpliendo, con
+  prueba.** `MEDICIONES.md` (07/12, 30/11, 23/11, 18/11 — una por semana, sin huecos) y `WATCHLIST.md` son
+  los dos únicos archivos que escribe esta corrida.
+  ✅ **Y la ruta es más barata que la del 07/12: la API de commits cuesta un run de 10 segundos, contra el
+  `git clone` + `fetch --unshallow` que esta corrida intentó y ABORTÓ a los 2 minutos** (el repo pesa
+  cientos de MB en `qc/`). **Para verificar historial, `commits?path=` reemplaza al clone.**
+- **PRODUCED llega hasta el 13-dic y la ventana cierra el 14-dic: el registro está al día en fecha por
+  segunda ventana seguida.** El problema sigue siendo las filas que faltan, no el atraso.
+- **Cero piezas de catálogo premium:** quinta ventana seguida sin QUOTES premium.
+- **Un solo cross-post de animación al feed** (`DgtKxd-hEx8`, 17.234/324, 275.114 reproducciones), contra dos
+  el 07/12. 🚨 **Y es la pieza de video más grande que registra esta serie en el feed principal.**
+  Dato de composición; la decisión es del operador.
+- **MELODY CLAY y KIRK FRANKLIN: SÉPTIMA corrida sin resolver.** Siguen fuera de la ventana de 20 posts y
+  sus shortCodes nunca se anotaron.
+
+### COSTO DE LA CORRIDA
+
+5 corridas de `instagram-scraper`/`cheerio-scraper` de lectura + 2 de OCR + 2 de escritura. Feed propio
+`resultsLimit 20` (0,023 CU) · 25 shortCodes guardados (0,009 CU) · grilla 30 para las cuatro de alta
+frecuencia (0,034 CU) · grilla 20 para las ocho restantes (0,045 CU) — **proxy estándar, nunca residencial.**
+`s-r/google-lens-ocr`: **13 tapas en dos corridas** (~8 centavos).
+`cheerio-scraper` para leer el repo, lanzar el OCR sin transcribir URLs firmadas, verificar commits y escribir.
+
+🚨 **HALLAZGO DE INFRAESTRUCTURA — `raw.githubusercontent.com` RESPONDE DESDE EL PROPIO CONTENEDOR, NO HACE
+FALTA APIFY PARA LEER.** Confirmado en esta sesión programada, ruta por ruta:
+
+| ruta | resultado |
+|---|---|
+| `raw.githubusercontent.com/.../ARCHIVO.md` **desde el contenedor** | ✅ **200** — los tres archivos bajados con `curl`, gratis e instantáneo |
+| `api.github.com/user` | ✅ 200 |
+| `api.github.com/user/repos` | ❌ 400 *"sessions are bound to their configured repositories"* |
+| `api.github.com/repos/HustlersNHoodMedia/HNTH/*` | ❌ **403** — *"GitHub access to this repository is not enabled for this session"* |
+| `api.github.com/repos/.../commits?path=` **vía run de Apify** | ✅ 200 — **la ruta barata para verificar historial** |
+| `git clone --depth 1 --filter=blob:none` + `fetch --unshallow` | ⚠️ **abortado a los 2 min** — el repo pesa cientos de MB |
+
+✅ **Confirma lo escrito el 30/11 y lo mide otra vez: LEER es `curl` a raw desde el contenedor; ESCRIBIR
+necesita un run de Apify; VERIFICAR historial ahora es `commits?path=` por run, que reemplaza al clone.**
+⚠️ **Y la trampa del caché de `raw` sigue vigente** (anotada el 07/12): después de escribir, `raw` puede
+seguir sirviendo la versión vieja, así que la verificación de la propia escritura va por la API de contenidos
+(el SHA del commit que devuelve el PUT), no por `raw`.
+⚠️ **Un error de esta corrida, anotado para no repetirlo:** el primer intento de lanzar el OCR desde
+`cheerio-scraper` pasó el cuerpo del POST como `payload` y falló cuatro veces con
+*"RequestError: Unexpected option: payload"*. **`context.sendRequest` usa `got`: la opción es `body`.**
