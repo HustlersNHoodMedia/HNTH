@@ -4417,6 +4417,128 @@ nene (`@dmoneysdaily`) escribió por DM que aceptaba el reposteo pero no que la 
 hijo, y el operador borró el post de IG. **Es el primer retiro por reclamo de una fuente que registra este
 archivo.** Se anota el hecho y su fecha; **qué hacer con eso es del operador.**
 
+### WATCHLIST — lo medido esta corrida
+
+Se midieron **las 12 cuentas**, con grilla fresca `resultsLimit: 30` para las cuatro de alta frecuencia y
+`resultsLimit: 20` para las ocho restantes (subido desde 10 por el pedido del 07/12 sobre `rhtvgame.ing`),
+más los **23 de 25 shortCodes guardados** el 07/12.
+
+| cuenta | n>=24h | <24h | mediana hoy | 07/12 | ratio hoy | 07/12 | video |
+|---|---|---|---|---|---|---|---|
+| `goodnews_movement` | **22** | 0 | **13.378** (2,97x) | 42.052 (n=8) | **1,0%** | 1,8% | 8/22 |
+| `rhtvmusic` | **18** | 0 | **8.074** (1,79x) | 7.601 | 3,9% | 3,6% | 17/18 |
+| `raphousetv` | 27 | 2 | **5.246** (1,16x) | 4.646 | **6,2%** | 6,0% | 14/27 |
+| `raphousetvclips` | **19** | 0 | **5.148** (1,14x) | 8.281 | 4,3% | 6,7% | 19/19 |
+| `rhtvgame.ing` | **16** | 0 | **4.702** (1,04x) | n=2 | 2,9% | 1,7% | 8/16 |
+| `theneighborhoodtalk` | **13** | **17** | **3.873** (0,86x) | n/c | **10,1%** | 10,7% | 6/13 |
+| `rhtvstreams` | **17** | 0 | **3.617** (0,80x) | 3.252 | 4,3% | 6,0% | 15/17 |
+| `becauseofthem` | **20** | 0 | **2.315** (0,51x) | 2.118 | 1,0% | 1,9% | 2/20 |
+| `rhtvsports` | **19** | 0 | **1.665** (0,37x) | 1.775 | 3,9% | 4,7% | 4/19 |
+| `rap.housetv` | **19** | 1 | **1.212** (0,27x) | n/c 1.038 | 4,3% | 6,4% | 8/19 |
+| `blacknews` | 29 | 1 | **242** (0,05x) | 304 | **7,9%** | 16,5% | **0/29** |
+| `evelyn_starseed` | **16** | 1 | **17** (0,00x) | n=1: 9.497 | 1,3% | 0,9% | 8/16 |
+
+**Lo que se movió:**
+
+- ✅ 🚨 **LAS 12 CUENTAS TIENEN NÚMERO, Y POR PRIMERA VEZ NINGUNA QUEDA `NO COMPARABLE` POR FALTA DE n.** El
+  ajuste del instrumento resolvió los dos problemas que el 07/12 quedaron abiertos: **`theneighborhoodtalk`
+  devolvió 30 filas** (13 maduras) después de cuatro corridas cortas y una en cero, y **`rhtvgame.ing` pasó
+  de n=2 a n=16** con el límite 20 que se había pedido. **El instrumento mejoró por primera vez en cinco
+  corridas. MEDIDO.** ⚠️ **Y la primera pérdida del procedimiento de shortCodes guardados en cinco
+  validaciones:** los dos de `goodnews_movement` (`DgipodMABUu` · `DgczTOnhWIb`) volvieron `error: not_found`.
+  Se cubrió con la grilla fresca, que esta semana sí salió.
+- 🚨 **`evelyn_starseed`: LA REGLA DE n CHICO SE REPRODUCE POR SEXTA VEZ, Y OTRA VEZ CON UNA CUENTA
+  PERSONAL.** Entró el 07/12 por cross-post con **n=1 y 9.497 likes (2,11x).** Su grilla propia da **n=16 y
+  mediana 17** — la distribución está casi toda en likes ocultos o de dos cifras, y aquel post era un hit
+  aislado (hoy 9.967). **De 2,11x a 0,00x.** Mismo patrón exacto de `mariahmpearson` (262x → 0,00x) y
+  `kind100list` (1.239 → 124). **→ DESCARTADA.** ✅ **Y la regla de no escribirle entrada hasta tener grilla
+  propia volvió a pagar: evitó una línea falsa por segunda semana seguida.**
+- 🚨 **`goodnews_movement`: LA CORRECCIÓN QUE TRAE EL n.** Pasa de 42.052 (n=8) a **13.378 con n=22.** No es
+  una caída de la cuenta: **es la primera vez que se la mide con n grande**, y su serie de n chico (34.110 con
+  n=9, 42.052 con n=8) quedaba arriba por tener pocas piezas y todas de las buenas. **La lectura correcta es
+  que 13.378 reemplaza a las anteriores, no que la cuenta bajó 68%.** ✅ **Y su rasgo sí se sostiene y se
+  refuerza: ratio 1,0%, el más bajo de la lista por OCTAVA corrida seguida** (1,2% · 0,7% · 0,9% · 1,2% · 1% ·
+  1,1% · 1,8% · **1,0%**). Techo `Df2gthGvaEN` 50.076/771 (video 85s).
+- 🚨 **EL CONTRASTE VOLUMEN-CONTRA-CONVERSACIÓN: OCTAVA VENTANA SEGUIDA.** `goodnews_movement` **13.378
+  (2,97x) con 1,0%** contra `blacknews` **242 (0,05x) con 7,9%**: **55 veces de diferencia en alcance y 7,9
+  en ratio, en direcciones opuestas.** ⚠️ **Pero la brecha se achicó mucho** (07/12 eran 138x y 9,2x), y las
+  dos puntas se movieron hacia el centro a la vez. **Sigue siendo el dato más reproducible del archivo en
+  dirección; su magnitud no es estable.**
+- 🚨 **`raphousetv`: SEXTA LECTURA EN LA MISMA BANDA Y QUINTA VENTANA DE RATIO EN 6,0-6,2%.** Mediana 5.246
+  (1,16x), n=27. Serie: 5.156 → 5.960 (JSON) → 5.326 → s/d → 4.333 → 3.861 → 4.424 → 4.646 → **5.246.**
+  **Ocho mediciones, tres instrumentos, todas entre 3.861 y 5.960.** Ratio: 6% · 6,1% · 6,0% · **6,2%** en
+  cuatro ventanas seguidas. **Es el número más reproducible que tiene este archivo.** Techo `Dg0tBeFxRlz`
+  22.765/620 (video 139s). Ratio máximo maduro `Dg08hGFNJ5h` **6.355/2.093 = 32,9%** (imagen).
+  **Sin semilla esta ventana: strike 3.**
+- 🚨 **`blacknews` BAJA SU RATIO A LA MITAD, DE 16,5% A 7,9%, CON n COMPARABLE (32 → 29).** Es la primera vez
+  que su rasgo distintivo se mueve tanto con el n en condiciones. Su mediana sigue siendo la más baja de la
+  lista (242, 0,05x) y **0 de 29 video: SEXTA ventana seguida sin nada de video, única de la lista así.**
+  Techo `DgqkN_nh2pG` 5.440/432 (imagen). Ratio máximo maduro `Dg2jNlcBCh9` 4.025/430 = 10,7% — ⚠️ y esta vez
+  **sobre 4.025 likes, no sobre 276**: es el primer ratio alto suyo con alcance real detrás.
+  **Sin semilla propia esta ventana.**
+- ✅ **`theneighborhoodtalk`: PRIMERA LECTURA FRESCA EN CINCO CORRIDAS. 3.873 (0,86x), n=13, ratio 10,1%.**
+  Serie: 8.368 → 7.993 → 4.113 → 17.809 (JSON) → 14.630 → s/d → 4.003 → 6.360 → 3.832 → n/c → **3.873.**
+  **Su ratio confirma el perfil por tercera ventana comparable (11,5% · 10,7% · 10,1%).** ⚠️ **17 de sus 30
+  piezas tenían <24h: publica a una velocidad que el límite 30 apenas alcanza a cubrir.** Techo `Dg3MZm6BR5_`
+  16.219/728 (imagen). Ratio máximo maduro `Dg3I0YJO6Yp` **3.163/1.380 = 43,6%** (video de 12s) — **sigue la
+  mecánica de cebo ya anotada: conteo alto ahí no implica texto cosechable.** **Strike 12.**
+- 🚨 **`raphousetvclips` BAJA DE 8.281 A 5.148, pero con n de 9 a 19: misma corrección de n que
+  `goodnews_movement`, en chico.** Su ratio baja de 6,7% a 4,3% y **sale de la banda del grupo RapHouseTV por
+  primera vez.** 🚨 **Y su techo nuevo es el más grande de todo el grupo: `DenZc6FxWMb` 77.028/366** (ratio
+  0,5% — alcance grande sin conversación, el perfil contrario al del grupo). **19 de 19 video.** Sin semilla.
+- **`rhtvmusic` 8.074 (1,79x), n=18: TERCERA lectura comparable seguida** (8.124 → 7.601 → **8.074**).
+  **Tres ventanas dentro de un 7%: con `raphousetv` y `rhtvsports`, de las más predecibles de la lista.**
+  Su ratio 3,9% confirma 3,5% y 3,6%. ⚠️ Su techo es **el mismo post por tercera semana** (`DgGFZyKshja`,
+  46.996 → 50.314 → **52.848**, +5,0% más): **dato blando de maduración.** 17 de 18 video. **Strike 6.**
+- **`rhtvstreams` 3.617 (0,80x), n=17.** Serie: 4.068 → 3.850 → 3.252 → **3.617.** ✅ **Corta la baja lenta de
+  tres ventanas.** Su ratio vuelve de 6,0% a **4,3%**, así que **la entrada en la banda del grupo que se
+  anotó el 07/12 NO se reprodujo**: su perfil de ratio queda otra vez sin definir (3,3% · 6,0% · 4,3%).
+  Techo `DgMEpE4u811` 17.531/466, **el mismo post, +2,6%.** 15 de 17 video. Sin semilla, quinta revisión.
+- **`becauseofthem` 2.315 (0,51x), n=20: QUINTA ventana seguida debajo de nuestra mediana**, y su ratio baja
+  a **1,0%**, empatando con `goodnews_movement` en el mínimo de la lista. 🚨 **Y su techo es otra vez una
+  IMAGEN, y es enorme: `DgPt76JRk7n` 111.654/340 (0,3%).** 2 de 20 video. 🚨 **DÉCIMA ventana sin aparecer
+  como fuente en PRODUCED.** Una sola semilla histórica (Teddy Gant, 20-sep); el criterio pide dos.
+- **`rhtvsports` 1.665 (0,37x), n=19: QUINTA medición casi idéntica** (2.121 · 1.962 · 1.764 · 1.775 ·
+  **1.665**). **Cinco lecturas dentro de un 25%.** ✅ **Y el control de maduración perdido el 07/12 se
+  recuperó: `DfdxrMTxnQi` 39.016**, que contra los 39.034 del 07/12 da **−0,05% en siete días** — **pieza
+  madura que no se mueve, cuarta confirmación.** 4 de 19 video. Sin semilla, sexta revisión.
+- **`rap.housetv` 1.212 (0,27x), n=19: VUELVE A SER MEDIBLE** después de la ventana no comparable.
+  Serie: 1.144 → 1.358 → 878 → (n/c 1.038) → **1.212.** Su ratio baja de 6,4% a 4,3%. Techo `Dg3FK_Iq3Od`
+  2.932/111. 8 de 19 video. Sin semilla propia, quinta revisión.
+- **`rhtvgame.ing` 4.702 (1,04x), n=16 — MEDIBLE OTRA VEZ con el límite 20.** Serie: 821 (n=1) → 4.342 →
+  2.884 → 5.669 → 8.865 → n=2 → **4.702.** 🚨 **Y aparece un techo que no tenía: `Dgf3piuAr9v` 141.203/2.873,
+  el más grande que midió esta lista fuera de `theneighborhoodtalk` y `becauseofthem`.** Ratio 2,9%.
+  8 de 16 video. Sin semilla, **séptima revisión — dos más que el criterio de salida.**
+- **Cross-posts nuevos aparecidos en la grilla de `goodnews_movement`, todos con n=1 y fuera de la cultura de
+  la cuenta** (regla del 23/11, no entran a ninguna sección): `ucf.edu` (universidad, 89.085/947),
+  `wilmingtonfire` (bomberos, 22.979/118), `dinoiles` (36.227/667) y `taygenuardi` (9.485/110).
+  ⚠️ **Y `united` volvió a aparecer: ya está en DESCARTADAS desde el 09/11, no se re-evalúa.**
+
+⚠️ **EL TECHO DE VIDEO: la formulación del 07/12 se sostiene y gana contraejemplos.** Techos nuevos de esta
+ventana: `rhtvgame.ing` 141.203 (**imagen**), `becauseofthem` 111.654 (**imagen**), `raphousetvclips` 77.028
+(video), `goodnews_movement` 50.076 (video 85s), `raphousetv` 22.765 (video 139s), `theneighborhoodtalk`
+16.219 (**imagen**), `blacknews` 5.440 (**imagen**). 🚨 **Cuatro de siete techos son IMÁGENES, contra dos de
+cinco el 07/12.** La formulación *el techo de una cuenta es del formato que esa cuenta publica* queda
+reforzada, y **"el techo es video" queda desmentida por segunda ventana. Decimosexta medición.**
+⚠️ Es un dato de formato, no una propuesta de cobertura.
+
+**shortCodes guardados para medir la semana que viene** (dueño verificado por `ownerUsername`):
+`goodnews_movement`: Df2gthGvaEN · Df2IFy4lbzR —
+`rhtvmusic`: DgGFZyKshja (control) · DgJXBHeszGK —
+`raphousetv`: Dg0tBeFxRlz · Dg2vEw4Mp3v —
+`raphousetvclips`: DenZc6FxWMb · Df8jEQxxsEm —
+`rhtvgame.ing`: Dgf3piuAr9v · DgNuFScg2rO —
+`theneighborhoodtalk`: Dg3MZm6BR5_ · Dg3rBQ3pc4G —
+`rhtvstreams`: DgMEpE4u811 (control) · DgwNHKMO9Wu —
+`becauseofthem`: DgPt76JRk7n · DgdLyArkh-J —
+`rhtvsports`: **DfdxrMTxnQi (control de maduración, recuperado)** · Dg3xgmkRycJ —
+`rap.housetv`: Dg3FK_Iq3Od · Dg29DUfqWaH —
+`blacknews`: DgqkN_nh2pG · Dg2jNlcBCh9.
+**shortCodes propios guardados:** las **seis ocultas de esta ventana** (`DgqLDQWktOK` · `DgsRgtiFqoB` ·
+`DgvmP8Bktoz` · `Dg0iWv4Fqob` · `Dg05FD_FkRk` · `Dg3AoYzS2Eq`) **para el chequeo del centinela** ·
+`Dg5r-WskoUE` y `Dg5Cx3kFp20` (<24h, ratio provisorio) · `Dgsq8EGls08` (techo 17,03x, para ver si un outlier
+propio sigue creciendo).
+
 ### CHEQUEO DEL LOOP
 
 - 🚨 **CINCO PIEZAS DE 12 (42%) NO TIENEN FILA EN PRODUCED. Es el peor porcentaje de la serie**
