@@ -1,2 +1,3 @@
 
 | 2026-12-15 | HNTH | CORREGIDO v2 · GEORGE HARRELL (operador: revisar titulo, cover e imagenes suaves) · titulo 182c -> 151c: "A SINGLE DAD WHO SLEPT IN HIS CAR CLEANS TENNESSEE STREETS FOR TIPS. A COP CALLED IT A SCAM AND GAVE HIM A $69 TICKET. NOW THE CITY WANTS IT THROWN OUT" · slides 2 y 3 reescalados con IA (estaban blandos, frames 720p) | igual | carrusel 3 | Apify ~$0,02 |
+| 2026-12-15 | HNTH | CORREGIDO v3 · GEORGE HARRELL (operador: cover con referencia Pubity en GPT2) · tapa recompuesta en GPT Image 2 con la tapa Pubity como referencia + foto FOX17 + frame del policia (circulo integrado, no pegado por codigo); segunda pasada para igualar la cara al original · titulo y slides sin cambios | igual | carrusel 3 | Apify ~$0,02 |
