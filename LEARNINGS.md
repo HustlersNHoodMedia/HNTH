@@ -422,3 +422,4 @@ upstream connect error or disconnect/reset before headers. reset reason: connect
 - 2026-11-26 · `TÍTULO` · DeEGYydRXNO (blanco mostrando el teléfono a sus amigos negros): el video es sobre él mostrándoles que tiene una novia negra, no sobre cuántas chicas tiene. El título "PULLED UP A WHOLE GROUP CALL" fue un error de lectura y el operador pidió borrar el post. Si la pantalla del teléfono no se lee clara, confirmar qué muestra antes de titular; ante la duda, preguntar.
 - 2026-12-09 · `PROCESO` · Tanda m1209: el operador pidió programar "2 por día max" (antes eran 3).
 - 2026-12-13 · `PROCESO` · El operador pidió volver a 3 publicaciones por día en total (todas las tandas recientes juntas).
+- 2026-12-18 · `TÍTULO` · El operador pidió no arriesgar en títulos cuando no está claro quién habla o el género de alguien en pantalla: usar términos neutros (THIS GRADUATE) antes que adivinar.
