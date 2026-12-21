@@ -4613,3 +4613,283 @@ seguir sirviendo la versión vieja, así que la verificación de la propia escri
 ⚠️ **Un error de esta corrida, anotado para no repetirlo:** el primer intento de lanzar el OCR desde
 `cheerio-scraper` pasó el cuerpo del POST como `payload` y falló cuatro veces con
 *"RequestError: Unexpected option: payload"*. **`context.sendRequest` usa `got`: la opción es `body`.**
+
+---
+
+## CORRIDA 2026-12-21 (12:02 UTC) — corrida semanal
+
+**Ventana:** 14-dic 12:02Z al 21-dic 12:02Z. 20 objetos scrapeados (`resultsLimit 20`, proxy estándar).
+**17 piezas editoriales maduras (>=24h).** Fuera del cálculo: `DhGqu7yB7XU` (cross-post de animación de
+`HustlersNTheHoodTv`, 3.575/91 · 2,5% · 63.012 reproducciones) · `DhLkGuzlpCo` (17,4h · **posteo pagado**,
+@paulalex, 20 slides, 1.253/17) · `DhLxA91EjNn` (15,5h · OCULTOS/70 · **repackage de comentarios de la pieza
+más grande de la serie**, ver abajo). Ocultas contadas como flop.
+**Títulos: 6 de 17 de PRODUCED.md + 10 por OCR** (`s-r/google-lens-ocr`, una corrida de 10 tapas, ~4 centavos).
+La 17ª (`Dg8Y814ygZW`) es una quote card de Bob Marley, identificada por caption y excluida de los cruces de
+título.
+
+### TABLA DE PIEZAS
+
+| # | shortCode | estructura | carril de origen | título (tal como salió en la tapa) | car | likes | com. | ratio | x4.510 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | `Dg_Tz_ljFvb` | carrusel 3 | prensa/TV local (PRODUCED) | A HIGH SCHOOL SENIOR IN ALABAMA WAS HOMELESS AND NOBODY AT HIS SCHOOL KNEW. HE TOOK THE ACT 7 TIMES AND JUST GOT INTO HARVARD ON A $360,000 SCHOLARSHIP | 151 | **14.618** | **569** | 3,9% | **3,24x** |
+| 2 | `DhBIMrpFoOZ` | carrusel 3 | prensa/TV local (PRODUCED) | A TEXAS MAILMAN WHO GAVE 36 YEARS TO THE JOB WAS SENT HOME WITHOUT PAY BEFORE CHRISTMAS. HE ASKED OBAMA FOR HELP. DAYS LATER, HIS COWORKERS CHEERED HIM BACK IN | 159 | **11.039** | **752** | **6,8%** | **2,45x** |
+| 3 | `DhBruEHFsrG` | carrusel 5 | prensa (PRODUCED) | A BASKETBALL PLAYER FROM DALLAS FACED THE DEATH PENALTY IN INDONESIA OVER THC GUMMIES. AFTER 19 MONTHS IN PRISON, HIS MOM GOT UP FROM HER WALKER TO HUG HIM | 155 | **9.828** | **448** | 4,6% | **2,18x** |
+| 4 | `DhECmDvkgAA` | portada+imagen | **sin fila en PRODUCED** | BACK WHEN SHAQ WAS A ROOKIE, HIS MOM CALLED HIM ASKING TO BORROW MONEY FOR TOYS FOR 5,000 KIDS. HE TOLD HER "I'LL TAKE CARE OF IT." 34 CHRISTMASES LATER, HE STILL DOES *(OCR)* | 168 | 8.410 | 92 | 1,1% | 1,86x |
+| 5 | `DhB6PANFgLx` | carrusel 3 | **sin fila en PRODUCED** | RUSSELL WILSON'S GEAR SOLD OUT AND NIKE DIDN'T RESTOCK IT. SO HE TOOK BACK HIS LOGO AND STARTED A KIDS' LINE WITH CIARA. NOW NIKE PARTNERS WITH HIM, AND HE SAYS IT'S DONE $450M *(OCR)* | 177 | 7.457 | 119 | 1,6% | 1,65x |
+| 6 | `Dg8Y814ygZW` | imagen única (quote) | **sin fila en PRODUCED** | MARLEY NEVER MISSED *(quote card, por caption)* | 32 | 7.382 | 65 | 0,9% | 1,64x |
+| 7 | `Dg-1u1Sknk-` | carrusel 3 | operador (famosa+gesto) | LATTO WENT BACK TO THE COUNTY SHE GREW UP IN AND GAVE CHRISTMAS TO MORE THAN 500 FAMILIES, THE SIXTH YEAR IN A ROW SHE'S DONE IT | 128 | 4.872 | 38 | 0,8% | 1,08x |
+| 8 | `DhG7bjqFpZl` | carrusel 3 | **sin fila en PRODUCED** | A DETROIT MAN WALKED 21 MILES A DAY TO HIS FACTORY JOB AND BACK FOR A DECADE WITHOUT MISSING A SHIFT. STRANGERS RAISED HIM $350,000 AND A DEALERSHIP GAVE HIM A NEW CAR. HE STILL DIDN'T QUIT *(OCR)* | 190 | 3.471 | 111 | 3,2% | 0,77x |
+| 9 | `DhJIt0cFjEr` | portada+imagen | **sin fila en PRODUCED** | 78 YOUNG MEN FROM CHICAGO HIGH SCHOOLS SHOWED UP FOR WHAT THEY THOUGHT WAS A LEADERSHIP EVENT. MOREHOUSE COLLEGE WAS THERE TO TELL EVERY ONE OF THEM THEY GOT IN *(OCR)* | 161 | 2.733 | 106 | 3,9% | 0,61x |
+| 10 | `Dg8qVEDltoc` | carrusel 3 | **sin fila en PRODUCED** | A STEPDAD WHO HAS RAISED HIS DAUGHTER FOR 9 YEARS THOUGHT HE WAS READING A NORMAL CHRISTMAS CARD UNTIL HE GOT TO THE LAST LINE *(OCR)* | 126 | 2.310 | 39 | 1,7% | 0,51x |
+| 11 | `DhCzUm1hCSb` | imagen única | **sin fila en PRODUCED** | JAMAL MASHBURN WAS 7 WHEN HIS MOM POINTED AT A GARBAGE MAN AND SAID, "THAT'S WHAT YOU'RE GONNA BE." HE ANSWERED, "NO, I'M GONNA BE RICH." TODAY HE'S WORTH $100M AND OWNS A GARBAGE COMPANY *(OCR)* | 188 | OCULTOS | **80** | - | flop |
+| 12 | `DhIrZvJliPA` | portada+imagen | **sin fila en PRODUCED** | AN ATLANTA MAN WHO LIVES ALONE SAYS TURKISH AIRLINES BROKE HIS $40,000 WHEELCHAIR ON A FLIGHT HOME. THE AIRLINE OFFERED HIM $2,062 *(OCR)* | 131 | OCULTOS | **74** | - | flop |
+| 13 | `DhF-MeFlkZt` | portada+imagen | **sin fila en PRODUCED** | A SINGLE MOM LOST HER JOB AFTER 13 YEARS AND COULDN'T AFFORD CHRISTMAS. WHILE HER DAUGHTER WAS AT SCHOOL TAKING A FINAL, STRANGERS SHOWED UP WITH EVERYTHING ON THE GIRL'S WISH LIST *(OCR)* | 182 | OCULTOS | 50 | - | flop |
+| 14 | `DhES7SqlhYu` | carrusel 4 | **sin fila en PRODUCED** | A DAUGHTER OF FARMWORKERS BECAME THE FIRST DOCTOR IN THE FAMILY AND HANDED MOM AND DAD HER FIRST PAYCHECK. DAD TRIED SO HARD NOT TO CRY *(OCR)* | 136 | OCULTOS | 18 | - | flop |
+| 15 | `Dg-RjA0lhcB` | portada+imagen | operador (repackage viral) | A DAD TYPED OUT WHAT HE REALLY THOUGHT ABOUT THE TRUCK HIS SON SENT HIM, BUT IT WENT STRAIGHT TO THE GUY SELLING IT | 115 | OCULTOS | 16 | - | flop |
+| 16 | `DhJguTKln16` | carrusel 3 | **sin fila en PRODUCED** | A 10-YEAR-OLD BOY SPENT MORE THAN 6 YEARS IN FOSTER CARE. A JUDGE ASKED HOW HE'D FEEL IF THE COUPLE HE LIVES WITH ADOPTED HIM. HE SAID "I WOULD PROBABLY CRY MY SOUL OUT." SHE MADE IT OFFICIAL RIGHT THERE *(OCR)* | 204 | OCULTOS | 15 | - | flop |
+| 17 | `Dg9bvkKBxY2` | imagen única | prensa/feeds (PRODUCED) | WARREN BUFFETT'S WILL GIVES $100,000 TO EVERY LONGTIME WORKER AT HIS HEADQUARTERS, THE SAME SALARY HE PAID HIMSELF EVERY YEAR FOR DECADES | 137 | OCULTOS | 9 | - | flop |
+
+**Medianas:** visibles (10) **7.420 (1,65x)** · con ocultas como flop (17) **2.733 (0,61x)** ·
+**7 de 17 arriba de 4.510 (41%).**
+
+### MEDIANAS POR ESTRUCTURA (contra las del manual)
+
+| estructura | n | visibles | mediana visible | mediana del manual |
+|---|---|---|---|---|
+| carrusel de fotos (3+) | 9 | 7 | **7.457 (1,65x)** | 9.294 |
+| portada + imagen | 5 | 2 | **5.572 (1,24x)** | 9.650 |
+| imagen única | 3 | 1 | 7.382 (1,64x) · n=1, no es mediana | 6.571 |
+
+### MEDIANAS POR CARRIL DE ORIGEN
+
+| carril | n | mediana (ocultas = 0) |
+|---|---|---|
+| prensa / TV local (fila en PRODUCED) | 4 | **10.434** |
+| operador | 2 | 2.436 |
+| **sin fila en PRODUCED** | 11 | **2.310** |
+
+🚨 **Y la salvedad que va pegada a esa tabla: el carril de 11 piezas NO ES UN CARRIL, es el agujero del
+registro.** No se puede responder "qué origen trae lo que rinde" para 11 de 17 piezas porque su origen no está
+escrito en ningún lado. La tabla se anota entera para que no se lea el 10.434 como un hallazgo de carril: es el
+número de las cuatro piezas cuya trazabilidad existe. **Correlación de trazabilidad, no de causa.**
+
+### 🚨 REPACKAGE PERDIDOS
+
+**Ninguna pieza visible pasó el 8%.** El máximo es `DhBIMrpFoOZ` con **6,8% y 752 comentarios — el conteo
+absoluto más alto de la ventana por lejos**, sobre una historia de un trabajador castigado justo antes de
+Navidad. Perfil de aporte, no de pelea. Candidato número uno de cosecha de la ventana, y quedó debajo del
+corte del 8% por 1,2 puntos.
+Siguen `Dg_Tz_ljFvb` (569 com · 3,9%) y `DhBruEHFsrG` (448 com · 4,6%).
+
+🚨 **Y EL PUNTO CIEGO, QUE ESTA VENTANA MIDE POR PRIMERA VEZ CON NÚMEROS: 7 PIEZAS NO TIENEN RATIO
+CALCULABLE.** Con los likes ocultos el denominador no existe, así que la única señal que el Editorial declara
+útil para esta cuenta —el ratio de comentarios— **no se puede computar en el 41% de la producción.** Tres de
+esas siete están en la banda de 50-80 comentarios (`DhCzUm1hCSb` 80 · `DhIrZvJliPA` 74 · `DhF-MeFlkZt` 50),
+que en las piezas VISIBLES de esta misma ventana corresponde al tramo de 7.000-8.400 likes
+(`DhECmDvkgAA` 92 com / 8.410 · `DhB6PANFgLx` 119 com / 7.457 · `Dg8Y814ygZW` 65 com / 7.382).
+**No dice que esas tres rindieron: dice que su conversación está en el mismo orden de magnitud que la de
+piezas que rindieron 1,6-1,9x, y que no hay forma de distinguirlas.** MEDIDO. Es dato de instrumento.
+
+### 🚨 MEDIDO — LA MEDIANA SE RECUPERA EN LOS DOS LADOS Y LA PRODUCCIÓN REBOTA
+
+**Serie semanal (visible / todas):** 26/10 4.307 · 02/11 4.294 · 16/11 3.139 / 2.560 · 23/11 2.189 / 1.866 ·
+30/11 8.942 / 4.640 · 07/12 7.894 / 3.153 · 14/12 6.804 / 892 · **21/12 7.420 / 2.733.**
+
+- **La visible corta tres bajas seguidas: +9% (6.804 → 7.420), segunda de la serie.**
+- **La de todas se multiplica por 3,1 (892 → 2.733) y sale del piso de la serie.**
+- **Y el denominador rebota fuerte: 18 → 15 → 12 → 17 piezas editoriales.** Tres ventanas de caída y una
+  recuperación al segundo valor más alto de la serie. MEDIDO.
+
+### 🚨 MEDIDO — EL ESCALÓN DEJA DE DESCANSAR EN UN SOLO OUTLIER, POR PRIMERA VEZ EN CUATRO VENTANAS
+
+La prueba que viene corriendo desde el 30/11: sacar la pieza techo y volver a medir.
+
+| ventana | mediana visible | sin el techo | caída |
+|---|---|---|---|
+| 07/12 | 7.894 | 4.558 (1,01x) | −42% |
+| 14/12 | 6.804 | 2.330 (0,52x) | −66% |
+| **21/12** | **7.420** | **7.382 (1,64x)** | **−0,5%** |
+
+🚨 **Sacar la pieza más grande de la ventana mueve la mediana medio punto porcentual.** Las tres ventanas
+anteriores perdían entre el 42% y el 66%. **La distribución de esta ventana es ancha: hay seis piezas entre
+4.872 y 11.039, no una punta sobre un piso.** MEDIDO, y es el dato más fuerte de la corrida.
+⚠️ **Lo que NO dice:** no dice que el trabajo mejoró. El denominador también subió de 12 a 17, y con más
+piezas visibles la mediana es menos sensible a cualquiera de ellas. **La dirección es el dato; la causa queda
+abierta.**
+
+### 🚨 MEDIDO — LAS OCULTAS: BAJA DEL TECHO PERO CUARTA VENTANA SEGUIDA EN O ARRIBA DEL 33%
+
+Serie: 30/11 **6 de 18 (33%)** · 07/12 **5 de 15 (33%)** · 14/12 **6 de 12 (50%)** · **21/12 7 de 17 (41%).**
+**Baja del máximo de la serie pero el número absoluto es el más alto que registró este archivo (7).**
+✅ **Verificado con un segundo scrapeo independiente** (`resultsType: details` sobre cuatro de los siete
+shortCodes): los cuatro devolvieron `likesCount: -1` otra vez, con `isCommentsDisabled: false`.
+**No es artefacto del scraper.** MEDIDO.
+
+### MEDIDO — LAS CUATRO LÍNEAS EMOCIONALES: UNDÉCIMA CORRIDA, Y ESTA VEZ NO SEPARAN POR NINGÚN LADO
+
+Cruce pedido: ¿usó todos los beats disponibles · causa pegada a cada reacción · cierra en consecuencia o
+gratitud · emoción en la PRIMERA oración?
+
+**Las tres de arriba cumplen las cuatro:**
+
+| | JAIDEN (3,24x) | SHELVIN (2,45x) | SHAW (2,18x) |
+|---|---|---|---|
+| todos los beats | ✅ sin casa · ACT 7 veces · entró con $360K | ✅ 36 años · sin sueldo · pidió a Obama · lo aplaudieron | ✅ pena de muerte · 19 meses · la madre lo abrazó |
+| causa pegada | ✅ "y nadie en su escuela sabía" | ✅ | ✅ |
+| cierra en consecuencia/gratitud | ✅ la beca | ✅ los compañeros aplaudiéndolo | ✅ **imagen, no dato: se levantó del andador** |
+| emoción en la 1ª oración | ✅ | ✅ | ✅ |
+
+**Pero dos de los flops también las cumplen:**
+
+| | ADOPCIÓN FOSTER (flop, 15 com) | HIJA DE JORNALEROS (flop, 18 com) |
+|---|---|---|
+| todos los beats | ✅ 6 años en el sistema · la pregunta de la jueza · la cita · lo hizo oficial | ✅ hija de jornaleros · primera doctora · le dio el primer sueldo |
+| causa pegada | ✅ | ✅ |
+| cierra en consecuencia/gratitud | ✅ "SHE MADE IT OFFICIAL RIGHT THERE" | ✅ "DAD TRIED SO HARD NOT TO CRY" |
+| emoción en la 1ª oración | ✅ | ✅ |
+
+🚨 **Cuatro de cuatro arriba y cuatro de cuatro abajo: el corte no tiene poder de separación en esta ventana,
+ni por el techo ni por el piso.** Es distinto de lo medido el 14/12, donde el corte sí separaba por el lado del
+piso (4 de 5 ocultas fallaban dos o más líneas). **Undécima corrida, y la formulación del 14/12 —"cumplir las
+cuatro no saca del piso; fallarlas deja ahí"— tampoco se reproduce: acá hay dos piezas que cumplen las cuatro
+y están en el piso.** MEDIDO.
+⚠️ **La clasificación cumple/falla es del analista, pieza por pieza, con n=16.** Se anota con esa salvedad y
+el corte sigue sin promoverse.
+
+### MEDIDO — LO QUE SÍ ES COMÚN A LAS TRES DE ARRIBA (descripción, no criterio)
+
+Las tres comparten cuatro rasgos contables, y ninguna pieza de abajo los tiene los cuatro:
+
+1. **Estructura carrusel de 3-5 slides** (las tres).
+2. **Fila en PRODUCED con fuente de prensa o TV local** (las tres; son 3 de las 4 piezas trazables).
+3. **Un número medible del obstáculo dentro del título** — 7 veces el ACT y $360.000 · 36 años y sin sueldo ·
+   19 meses y pena de muerte.
+4. **Un desenlace que ya ocurrió, con una persona haciéndolo** — entró a Harvard · los compañeros lo
+   aplaudieron · la madre se levantó del andador.
+
+⚠️ **Se anota como descripción de lo que tuvieron en común las tres piezas de arriba de esta ventana, n=3, y
+NO como corte.** Los dos flops del cuadro anterior tienen el rasgo 4 (la jueza lo hizo oficial, el padre
+aguantando el llanto) y no tienen el 1 ni el 2. **Para saber si el conjunto separa hace falta otra ventana.**
+
+### 🚨 MEDIDO — EL PAR MÁS LIMPIO DE LA SERIE: MISMO MECANISMO, PROTAGONISTAS DISTINTOS, RESULTADO OPUESTO
+
+`DhES7SqlhYu` — *"A DAUGHTER OF FARMWORKERS BECAME THE FIRST DOCTOR IN THE FAMILY AND HANDED MOM AND DAD HER
+FIRST PAYCHECK"* — **OCULTOS, 18 comentarios.**
+
+El mecanismo es exactamente el del PRIMER SUELDO ENTREGADO A LA FAMILIA, que es uno de los ganadores
+históricos de la cuenta (el del Publix: 34.000 likes, 7,5x la mediana de entonces). **Mismo gesto, mismo
+beat de cierre, misma estructura de carrusel. La variable que cambió entre los dos es el encaje cultural de
+los protagonistas.** Y el mismo cuadro se repite con `Dg9bvkKBxY2` (Buffett, OCULTOS con **9 comentarios, el
+piso absoluto de conversación de la ventana**).
+
+**Dos piezas, dos protagonistas fuera de la cultura de la cuenta, las dos ocultas, y una de ellas con el
+mecanismo mejor medido que tiene el sistema.** MEDIDO, n=2.
+⚠️ **La regla de encaje ya está escrita en el Editorial: esto no es un hallazgo nuevo, es su medición.** Y es
+el undécimo par en que el encaje aparece como la variable que explica la separación cuando varía — el 14/12
+fue el par MARRIED/RAYLAN, con la misma lectura y la misma conclusión.
+
+### 🚨 MEDIDO — SATURACIÓN: DOS PARES EN LA MISMA VENTANA, Y UNO ES EL MISMO DÍA
+
+**Par 1 — "extraños aparecieron a ayudar a un trabajador", 18-dic, 9 horas de diferencia:**
+`DhF-MeFlkZt` (14:30 · OCULTOS/50) y `DhG7bjqFpZl` (23:25 · 3.471 · **0,77x**).
+**Las dos debajo de la mediana.** La segunda del par es la que se puede medir y queda en 0,77x.
+
+**Par 2 — "hombre famoso + su madre", 17-dic, 6 horas de diferencia:**
+`DhCzUm1hCSb` (14:30 · Mashburn · OCULTOS/80) y `DhECmDvkgAA` (20:30 · Shaq · 8.410 · **1,86x**).
+**Acá el par NO se repite: una oculta y la otra 1,86x.**
+
+🚨 **Octavo y noveno par de saturación de la serie, y dan resultados contrarios entre sí.** El par 1 apoya la
+lectura de saturación; el par 2 la contradice con la misma distancia horaria y el mismo día.
+**Se anotan los dos. Con n=2 pares opuestos en una ventana, la saturación no se puede leer de esta corrida.**
+⚠️ Y el par 2 tiene una diferencia declarada que no es el orden: **Mashburn abre con un nombre propio y una
+edad** (la apertura peor medida de la tabla del manual), **Shaq abre con la situación** ("BACK WHEN SHAQ WAS A
+ROOKIE, HIS MOM CALLED HIM"). **Dato de composición, no conclusión: el par tiene dos variables moviéndose.**
+
+### MEDIDO — EL LARGO: DECIMOCUARTA CORRIDA SIN SEPARAR, Y LA BANDA CAMBIA DE LUGAR OTRA VEZ
+
+Las tres de arriba: **151 · 159 · 155** — una banda de 8 caracteres, y **ninguna pieza de abajo cae adentro**
+(los flops: 115 · 131 · 136 · 137 · 182 · 188 · 204).
+🚨 **Pero el 14/12 los dos techos estaban en 102 y 234, es decir en los extremos, y las ocultas se agrupaban
+en el medio: exactamente al revés.** Dos ventanas seguidas con una banda limpia en lugares opuestos es
+evidencia de ruido, no de efecto. **Decimocuarta corrida, el largo sigue retirado del reporte semanal.**
+
+### PIEZAS <24H, PARA MEDIR LA SEMANA QUE VIENE
+
+- `DhLxA91EjNn` (20-dic 20:30 · 9 slides · OCULTOS/70) — **es el repackage de comentarios de la pieza más
+  grande que registra esta serie** (CASADOS CON MUJER NEGRA, 92.523/4.312 según la fila de análisis del
+  21-dic 02:52Z en PRODUCED). **Segundo bocado de la misma historia. Medirlo maduro es la prueba directa del
+  Repackage Play sobre un hit propio** — no había un caso así en el archivo.
+- `DhLkGuzlpCo` (20-dic 18:37 · **posteo pagado**, @paulalex, 20 slides · 1.253/17) — queda fuera de las
+  medianas editoriales. Se anota porque es el primer posteo pagado que registra esta serie en el feed
+  principal. **Dato de composición del feed; la decisión es del operador.**
+
+### CONTROL DEL LAZO
+
+- 🚨 **EL AGUJERO DEL REGISTRO SE AGRANDA: 11 de 17 piezas publicadas (65%) no tienen fila en PRODUCED.md.**
+  Serie: 14/12 **5 de 12 (42%)** → **21/12 11 de 17 (65%).** Buscado con evidencia, por HISTORIA y no por
+  fuente: `Mashburn` → solo la fila de análisis · `Morehouse College` · `21 miles`/`21 millas` · `farmworker`/
+  `jornalera` · `wish list`/`lista de deseos` · `Christmas card`/`tarjeta de navidad` · `Marley` · `5,000 kids`
+  → **0 filas de producción.** `Russell Wilson` y `Prince Sullivan` devuelven solo filas viejas sin relación y
+  la fila de análisis. **Es la consecuencia directa y medida de lo que se viene anotando: sin fila no hay
+  carril de origen, y sin carril la pregunta de dónde buscar no tiene respuesta para dos tercios de la
+  producción.**
+- 🚨 **CUATRO PIEZAS ENTREGADAS EN LA VENTANA QUE NO APARECEN PUBLICADAS:** `GEORGE HARRELL` (entregada 15-dic,
+  **con cuatro correcciones encima**), `MOM HOUSE KEYS` / `BROTHEROFCOLOR MOM HOUSE` (15-dic, parecen la misma
+  historia en dos filas) y `BRAYLON STALEY` (20-dic). **Seis días para la primera.** El posteo es manual, así
+  que un atraso es esperable; **se anota el número, no una causa.**
+- 🚨 **LA CORRIDA DE LAS 02:52Z DE HOY ESCRIBIÓ EN PRODUCED Y NO EN MEDICIONES.** La fila
+  *"ANALISIS IG ultimos 60 posts (28-nov a 19-dic, medido 21-dic 02:52Z)"* existe en el registro con mediana
+  visible 5.675 y 20/59 ocultos, **y no hay bloque `CORRIDA 2026-12-21` en MEDICIONES.md** (verificado con
+  refetch con cache-buster: mismo tamaño, 377.842 bytes, 0 coincidencias). **Una medición cuyo detalle se
+  perdió: queda su resumen de una línea y nada más.**
+- **LEARNINGS_EDITORIAL.md: 264.349 bytes, sin cambios. Correcto** — congelado por decisión del operador
+  desde el 28-ago. No se reporta como falla.
+- **Cero piezas de catálogo premium: sexta ventana seguida sin QUOTES premium.**
+- **Un solo cross-post de animación al feed** (`DhGqu7yB7XU`, 3.575/91 · 63.012 reproducciones), contra uno el
+  14/12. ⚠️ **Y es 21 veces más chico en reproducciones que el del 14/12** (275.114). Dato de composición.
+- **MELODY CLAY y KIRK FRANKLIN: OCTAVA corrida sin resolver.** Siguen fuera de la ventana y sus shortCodes
+  nunca se anotaron.
+
+### PÁGINAS DE AFUERA — ver WATCHLIST.md para el detalle
+
+12 cuentas medidas. Lo que esta ventana cambia:
+
+- 🚨 **`raphousetv` ROMPE LA BANDA MÁS REPRODUCIBLE DEL ARCHIVO.** Ratio **5,5%** después de cinco ventanas en
+  6,0-6,2%, y mediana **3.563 (0,79x)** contra 5.246, con el n bajando de 27 a 15. **POSIBLE SHIFT — hace
+  falta otra semana.** Y la baja va en contra de la regla de lectura de n: con n más chico la mediana suele
+  SUBIR, acá bajó con el n bajando.
+- ✅ **`goodnews_movement`: ratio 0,9%, el más bajo de la lista por NOVENA corrida seguida.** Mediana 15.840
+  (3,51x) con n=20, consistente con el 13.378/n=22 del 14/12. **Es el rasgo más reproducible de la lista.**
+- ✅ **`blacknews`: SÉPTIMA ventana seguida con 0 de 22 video, única de la lista así.** Mediana 258 (0,06x),
+  plana contra 242. Su ratio sigue bajando: 16,5% → 7,9% → **5,3%**, tercera lectura de la caída.
+- 🚨 **`theneighborhoodtalk`: el instrumento ya no le alcanza. 21 de sus 30 piezas tenían <24h** (contra 17 de
+  30 el 14/12), así que la grilla de 30 deja n=9. Ratio **15,4%**, el más alto de la lista, contra 10,1%.
+  **Su perfil de ratio deja de ser estable y su n es el problema.**
+- ✅ **`raphousetvclips` confirma su ratio máximo maduro por TERCERA vez:** `Dffr-SYRnA8` 17,9% → 18,0% →
+  **18,4%**. **Sigue siendo la candidata más concreta para probar una cosecha.**
+- ✅ **Controles de maduración:** `DgMEpE4u811` (rhtvstreams) 17.531 → **17.504, −0,2% en siete días** — quinta
+  confirmación de que una pieza madura no se mueve. `DgGFZyKshja` (rhtvmusic) 52.848 → **55.164, +4,4%** y
+  `Dgf3piuAr9v` (rhtvgame.ing) 141.203 → **146.846, +4,0%**: las dos siguen creciendo, cuarta y segunda
+  semana. **Los techos grandes maduran más lento que las piezas medianas.**
+- ✅ **REGLA DE n CHICO, SÉPTIMA REPRODUCCIÓN Y LA MÁS GRANDE HASTA AHORA: `mariahmpearson` reaparece por
+  cross-post con un post de 1.457.554 likes (323x nuestra mediana).** Su grilla propia midió **0,00x con
+  n=16** el 14/12 y está DESCARTADA desde entonces. **La regla de no escribir entrada hasta tener grilla
+  propia se paga sola por tercera semana seguida.**
+
+### COSTO DE LA CORRIDA
+
+2 corridas de `instagram-scraper` de lectura de watchlist (0,060 + 0,025 CU) + 1 del feed propio
+`resultsLimit 20` (0,012 CU) + 1 de verificación de ocultas (0,0003 CU) + 3 de `cheerio-scraper`
+(lectura de repo, lanzamiento de OCR, recuperación del dataset de OCR) + 1 de escritura.
+**Proxy estándar, nunca residencial.** `s-r/google-lens-ocr`: **10 tapas en una corrida (~4 centavos).**
+
+✅ **CONFIRMADO POR TERCERA VEZ: `raw.githubusercontent.com` RESPONDE DESDE EL CONTENEDOR.** Los tres archivos
+(PRODUCED 1.060.307 · MEDICIONES 377.842 · WATCHLIST 44.736 bytes) bajados con `curl` en segundos y gratis.
+`api.github.com/repos/...` sigue devolviendo **403**. **LEER es `curl` a raw; ESCRIBIR necesita un run.**
+🚨 **Y un hallazgo nuevo de infraestructura: `api.apify.com` TAMBIÉN responde desde el contenedor.** Los
+datasets se bajan con `curl` usando la URL firmada que devuelve el run (`output.dataset`), **sin token y sin
+pasar por el límite de 262.144 bytes de `get-dataset-items`** — que fue lo que bloqueó la primera lectura de
+MEDICIONES esta corrida. **Es la ruta para cualquier dataset grande.**
+⚠️ **Y un error de esta corrida, anotado para no repetirlo:** pedirle a un run de `cheerio-scraper` que baje
+PRODUCED.md (1 MB) desde raw falló con *"Timeout awaiting 'request' for 60000ms"*. **Los archivos grandes del
+repo se bajan desde el contenedor, no desde un run.**
