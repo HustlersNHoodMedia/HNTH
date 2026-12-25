@@ -423,3 +423,4 @@ upstream connect error or disconnect/reset before headers. reset reason: connect
 - 2026-12-09 · `PROCESO` · Tanda m1209: el operador pidió programar "2 por día max" (antes eran 3).
 - 2026-12-13 · `PROCESO` · El operador pidió volver a 3 publicaciones por día en total (todas las tandas recientes juntas).
 - 2026-12-18 · `TÍTULO` · El operador pidió no arriesgar en títulos cuando no está claro quién habla o el género de alguien en pantalla: usar términos neutros (THIS GRADUATE) antes que adivinar.
+- 2026-12-25 · `PROCESO` · En apify/cheerio-scraper el campo de input `requestHandlerTimeoutSecs` no cuenta: el pageFunction cortó a los 60 s (requestHandler timed out) aunque los PUT siguieron en segundo plano. Para el puente de descargas usar `pageFunctionTimeoutSecs` y verificar en el repo que estén todas las partes.
