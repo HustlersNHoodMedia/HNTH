@@ -4893,3 +4893,270 @@ MEDICIONES esta corrida. **Es la ruta para cualquier dataset grande.**
 ⚠️ **Y un error de esta corrida, anotado para no repetirlo:** pedirle a un run de `cheerio-scraper` que baje
 PRODUCED.md (1 MB) desde raw falló con *"Timeout awaiting 'request' for 60000ms"*. **Los archivos grandes del
 repo se bajan desde el contenedor, no desde un run.**
+
+---
+
+## CORRIDA 2026-12-28 (12:02 UTC) — corrida semanal
+
+**Ventana:** 21-dic 12:02Z al 28-dic 12:02Z. 20 objetos scrapeados (`resultsLimit 20`, proxy estándar).
+**17 piezas editoriales maduras (>=24h).** Fuera del cálculo por <24h: `DhdEHjsy6mM` (22,3h · cross-post de
+animación de `HustlersNTheHoodTv`, OCULTOS/9 · 37.744 reproducciones · 10s) · `Dhd0AzhFhlT` (15,3h ·
+TIFFANY HADDISH · OCULTOS/10) · `DheODRgFn3D` (11,5h · OLANDRIA · OCULTOS/8). Ocultas contadas como flop.
+**Títulos: 14 de 17 de PRODUCED.md + 5 por OCR** (una corrida de `s-r/google-lens-ocr`, ~2 centavos).
+
+🚨 **LAS OCULTAS SE VERIFICARON ANTES DE LEERLAS COMO FLOP.** 11 de 20 objetos volvieron con `likesCount -1`,
+que es demasiado para asumir. Se re-scrapearon 4 de ellas por una ruta distinta (URLs de post directas en vez
+de crawl de perfil, run `4Mzhshe2xicPehgpO`) y **las cuatro volvieron -1 otra vez: el ocultamiento es real, no
+un fallo del instrumento.** Y hay confirmación independiente por el lado de los comentarios, que el
+ocultamiento NO toca: la mediana de comentarios de las ocultas maduras es **10** contra **78** de las visibles,
+un factor de 7,8. **MEDIDO. El centinela de ocultas se sostiene esta ventana** (y queda en pie la duda que el
+archivo ya anotó sobre él en una corrida anterior).
+
+### TABLA DE PIEZAS
+
+| # | shortCode | fecha | estructura | carril de origen | título | likes | com | ratio | x4.510 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | `DhSyw7FFqWg` | 23-dic | carrusel 3 | TV local (WSOC) | A MOM OF THREE TOOK HER KIDS TO DABABY'S FREE TOY GIVEAWAY AND CAME OUT TO FIND HER CAR TOWED. SHE HAD TO BORROW $480 TO GET IT OUT. DABABY PAID EVERYBODY BACK. | **7.372** | 180 | 2,44% | **1,63x** |
+| 2 | `DhOl3XDFi9K` | 21-dic | carrusel 4 | IG por cuenta (@neighborhoodnipfnd) | NIPSEY'S BROTHER BLACC SAM GAVE AWAY HUNDREDS OF BIKES AND THOUSANDS OF TOYS ON SLAUSON, AND BROUGHT REAL SNOW TO SOUTH LA FOR THE KIDS. | 4.236 | 149 | 3,52% | 0,94x |
+| 3 | `DhX_0sqFux9` | 25-dic | carrusel 3 | prensa (ACLU-CO) | A SWAT TEAM RAIDED A GRANDMA'S HOME AND FOUND NOTHING. SHE SUED AND WON $601,000. | 2.965 | 78 | 2,63% | 0,66x |
+| 4 | `DhRTfJOlgLX` | 23-dic | carrusel 3 | TV local (WDIV) | A SINGLE MOM WORKED TWO JOBS TO BUY HER GIRLS' CHRISTMAS GIFTS. HER HOUSE CAUGHT FIRE, THEN SOMEBODY BROKE IN AND STOLE THEM ALL. PEOPLE HAVE ALREADY GIVEN HER OVER $11K. | 2.220 | 54 | 2,43% | 0,49x |
+| 5 | `DhVXgCWlt_7` | 24-dic | carrusel 3 | IG por cuenta (@miaray) | A MOM WITH NO CAR USED TO PUSH A SHOPPING CART FULL OF PACKAGES TO THE POST OFFICE. THE HANDBAG BUSINESS SHE STARTED WITH $99 DID $50 MILLION IN SALES THIS YEAR. | 2.180 | 43 | 1,97% | 0,48x |
+| 6 | `DhahFtclkx-` | 26-dic | carrusel 3 | TV local (KSDK) | POLICE SHUT DOWN A FREE TOY GIVEAWAY AND KIDS LEFT CRYING. ANTHONISE GARTH, THE WOMAN BEHIND IT, FOUND THEIR PARENTS IN THE COMMENTS. ON CHRISTMAS EVE, 54 KIDS GOT THEIR GIFTS. | 2.114 | 106 | 5,01% | 0,47x |
+| 7 | `DhOH2qrtxLH` | 21-dic | imagen única | archivo de tweets | NIPSEY ONCE SAID DO ONE THING YOU FEAR EVERY DAY. KILL FEAR. | 1.910 | 9 | 0,47% | 0,42x |
+| 8 | `DhQhFapllq5` | 22-dic | carrusel 3 | TV local (New Orleans) | A 15-YEAR-OLD BORN WITH SICKLE CELL ALWAYS TOLD HIS MOM, 'I JUST WANT TO BE REGULAR.' THIS WEEK HE WALKED OUT OF THE HOSPITAL CURED. | 1.472 | 78 | 5,30% | 0,33x |
+| 9 | `DhY5uB_FrCq` | 25-dic | portada+imagen | IG/X famoso (@MicahhParsons11) | MICAH PARSONS WON'T LET HIS KIDS BELIEVE IN SANTA. 'DADDY GOT YOU THESE GIFTS.' | 824 | 54 | **6,55%** | 0,18x |
+| 10 | `DhLxA91EjNn` | 20-dic | carrusel 9 | barrido TikTok / repackage | A MAN WENT VIRAL FOR SAYING 'IT'S SO HARD BEING MARRIED TO A BLACK WOMAN.' THOUSANDS OF HUSBANDS SAID HE'S RIGHT. | OCULTOS | **217** | s/d | 0,00x |
+| 11 | `DhTo2SjSQSU` | 23-dic | imagen única | archivo de tweets | NIPSEY ONCE TWEETED SUCCESS IS TO BE MEASURED NOT SO MUCH BY THE POSITION THAT ONE HAS REACHED IN LIFE AS BY THE OBSTACLES WHICH HE HAS OVERCOME. | OCULTOS | 13 | s/d | 0,00x |
+| 12 | `DhQRbT9lr2q` | 22-dic | carrusel 5 | prensa / deporte | JA MORANT'S GREAT-GRANDMOTHER HAD NEVER WATCHED HIM PLAY AN NBA GAME IN PERSON. SHE SURPRISED HIM BEFORE THE GAME, AND HE WENT OUT AND SCORED 31, HIS MOST ALL SEASON. | OCULTOS | 12 | s/d | 0,00x |
+| 13 | `DhTiRy9EjuS` | 23-dic | carrusel 3 | prensa (Review-Journal/KTNV) | A RESTAURANT WAS CLOSING AND THE WHOLE STAFF WAS ABOUT TO LOSE THEIR JOBS. A WAITER WHO'D BEEN THERE 28 YEARS WAS SECRETLY BUYING IT WITH HIS BROTHER. NOW HE'S THE BOSS, AND HIS CREW STAYED WITH HIM. | OCULTOS | 12 | s/d | 0,00x |
+| 14 | `DhbdSx3FmmR` | 26-dic | carrusel 4 | TV local (WLKY) | THIEVES STOLE $3,000 IN EQUIPMENT FROM THIS 21-YEAR-OLD FATHER WHO DETAILS CARS, SO HIS CHRISTMAS MONEY WENT TO REPLACING IT. THEN AN ANONYMOUS DONOR PAID FOR WHAT HIS KIDS NEEDED. | OCULTOS | 10 | s/d | 0,00x |
+| 15 | `DhbKWRKFkUn` | 26-dic | carrusel 3 | TV local (WSMV) | THIS MAN WORKED AT A COLLEGE AND SPENT YEARS PAYING STUDENTS' TUITION OUT OF HIS OWN POCKET. HE JUST TURNED 100, AND HIS OLD STUDENTS THREW HIM A SURPRISE PARTY. | OCULTOS | 8 | s/d | 0,00x |
+| 16 | `DhNsoAyFtKk` | 21-dic | portada+imagen | TV local (WXYZ) | A 12-YEAR-OLD TRAPPED IN A HOUSE FIRE HANDED HIS 5-YEAR-OLD BROTHER OUT THE WINDOW TO FIREFIGHTERS FIRST. | OCULTOS | 6 | s/d | 0,00x |
+| 17 | `DhQ91icEl6B` | 22-dic | carrusel 3 | TV local (WIS) | A LITTLE GIRL KEPT LOSING HER BARRETTES, SO SHE AND HER MOM INVENTED ONE THAT STAYS IN. A MAJOR COMPANY PASSED ON IT. NOW AMAZON SHIPS IT AND SHE'S STILL IN COLLEGE. | OCULTOS | 4 | s/d | 0,00x |
+
+**Medianas:** visibles (9) **2.180 (0,48x)** · con ocultas como flop (17) **824 (0,18x)** · **1 de 17 arriba
+de 4.510.**
+
+### 🚨 MEDIDO — LA CAÍDA MÁS GRANDE DE LA SERIE DE SIETE VENTANAS
+
+| corrida | n maduras | visibles | mediana visible | x | con ocultas=flop | ocultas |
+|---|---|---|---|---|---|---|
+| 16-nov | 10 | 7 | 3.139 | 0,70x | 2.560 (0,57x) | 3 (30%) |
+| 23-nov | 17 | 15 | 2.189 | 0,49x | 1.866 (0,41x) | 2 (12%) |
+| 30-nov | 18 | 12 | 8.942 | 1,98x | 4.640 (1,03x) | 6 (33%) |
+| 07-dic | 15 | 10 | 7.894 | 1,75x | 3.153 (0,70x) | 5 (33%) |
+| 14-dic | 12 | 6 | 6.804 | 1,51x | 892 (0,20x) | 6 (50%) |
+| 21-dic | 17 | 10 | 7.420 | 1,65x | 2.733 (0,61x) | 7 (41%) |
+| **28-dic** | **17** | **9** | **2.180** | **0,48x** | **824 (0,18x)** | **8 (47%)** |
+
+- 🚨 **La mediana visible cae 71% en siete días** (7.420 → 2.180) **y queda en el piso de la serie, empatada
+  con el 2.189 del 23-nov.** Del lado contado-con-ocultas, **824 es el número más bajo de las siete ventanas.**
+  **MEDIDO, n=17 — el mismo n que la semana pasada, así que la caída no es efecto del tamaño de la grilla.**
+- 🚨 **Las ocultas: QUINTA VENTANA SEGUIDA en o arriba del 33%** (33 · 33 · 50 · 41 · **47%**).
+- ⚠️ **Y el volumen NO explica nada: 17 piezas maduras las dos semanas.** La producción no bajó; bajó lo que
+  rindió.
+
+### MEDIANAS POR ESTRUCTURA (contra las del manual)
+
+| estructura | n | visibles | mediana visible | mediana del manual |
+|---|---|---|---|---|
+| carrusel de fotos (3+) | 13 | 7 | **2.220 (0,49x)** | 9.294 |
+| portada + imagen (2) | 2 | 1 | 824 · **n=1, no es mediana** | 9.650 |
+| imagen única | 2 | 1 | 1.910 · **n=1, no es mediana** | 6.571 |
+
+⚠️ **Esta ventana NO permite comparar estructuras entre sí:** sólo el carrusel tiene n medible. Las otras dos
+tienen una pieza visible cada una. **Se anota para que el 824 y el 1.910 no se lean como medianas.**
+- **Las medianas del manual siguen sin reproducirse: ventana número diecisiete.**
+
+### MEDIANAS POR CARRIL DE ORIGEN
+
+| carril | n | visibles | mediana visible | ocultas |
+|---|---|---|---|---|
+| **TV local** | **8** | **4** | **2.167 (0,48x)** | **4 de 8** |
+| IG por cuenta | 2 | 2 | 3.208 (0,71x) | 0 |
+| prensa | 2 | 1 | 2.965 · n=1 | 1 |
+| archivo de tweets | 2 | 1 | 1.910 · n=1 | 1 |
+| IG/X famoso | 1 | 0 visibles útiles | 824 · n=1 | 0 |
+| barrido TikTok | 1 | 0 | OCULTOS | 1 |
+
+- 🚨 **TV local es 8 de 17 piezas (47%) y el único carril con n medible: 2.167 (0,48x), con la mitad oculta.**
+  **Es a la vez el carril que más produce y el que menos rinde en esta ventana. MEDIDO, n=8.**
+- ⚠️ **Pero el techo de la semana TAMBIÉN sale de TV local** (DABABY, WSOC, 1,63x). **El carril no es la
+  variable por sí solo: dentro del mismo carril están la mejor y cuatro de las ocultas.**
+- 🚨 **El barrido de TikTok: UNA pieza, y oculta.** Serie de su n: 09/11 2 · 16/11 1 · 23/11 0 · 30/11 0 ·
+  07/12 1 · 14/12 0 · **28/12 1.** (El 21/12 no es comparable: su tabla se armó por trazabilidad, no por
+  carril.) **Siete ventanas en las que el carril de techo más alto que declara el manual aportó entre 0 y 2
+  piezas.** Dato de composición de la producción, no de calidad del carril.
+
+### 🚨 REPACKAGE PERDIDOS
+
+**Ninguna pieza visible pasó el 8%.** Máximos: `DhY5uB_FrCq` **6,55%** (54 com sobre 824 likes — conteo
+absoluto chico, es ratio sobre número chico) · `DhQhFapllq5` 5,30% (78) · `DhahFtclkx-` 5,01% (106).
+Conteo absoluto más alto entre las visibles: `DhSyw7FFqWg` con 180.
+
+🚨 **EL PUNTO CIEGO CRECE: 8 de 17 piezas (47%) no tienen ratio calculable**, contra 7 de 17 (41%) el 21/12.
+Con los likes ocultos no hay denominador, así que la única señal que el Editorial declara útil para esta
+cuenta no se puede computar en casi la mitad de la producción. **Dato de instrumento, segunda ventana
+seguida en que se mide.**
+
+### 🚨 MEDIDO — LA PRUEBA QUE ESTA CORRIDA TENÍA PEDIDA: EL REPACKAGE SOBRE UN HIT PROPIO
+
+El 21/12 este archivo dejó registrado `DhLxA91EjNn` como **"el repackage de comentarios de la pieza más grande
+que registra esta serie"** y escribió que medirlo maduro sería **la prueba directa del Repackage Play sobre un
+hit propio — un caso que no estaba en el archivo.** Esta es esa medición.
+
+- **La semilla propia:** CASADOS CON MUJER NEGRA — **92.523 likes / 4.312 comentarios** (análisis 21-dic
+  02:52Z), re-medida en **94.175** el 21-dic 23:00Z. **20,9x la vara.** Queda fuera de esta ventana por fecha.
+- **El segundo bocado**, `DhLxA91EjNn` (20-dic, carrusel de 9 slides de comentarios cosechados), a 7,6 días:
+  **likes OCULTOS · comentarios 70 → 217 (+210%).**
+- 🚨 **Los 217 comentarios son el conteo absoluto más alto de toda la ventana, por encima del 180 de la pieza
+  que más rindió** — y es la única pieza del período cuyo conteo supera al del techo visible.
+
+**Cómo se lee, con la salvedad puesta:** del lado de la conversación el segundo bocado **sí** trajo el conteo
+más alto de la ventana, **MEDIDO**. Del lado del alcance, "falló" sólo se puede decir por la convención de
+este archivo (oculta = flop) **y el archivo ya tiene anotada una duda sobre ese centinela**, así que la
+afirmación va marcada: **el ratio es incomputable y no hay medición de alcance.** Lo que esta corrida agrega
+es el primer caso del archivo con la semilla y el segundo bocado medidos los dos. **Un caso, n=1. No alcanza
+para describir el Repackage Play, y hace falta un segundo par.**
+
+### 🚨 MEDIDO — SATURACIÓN: TRES ENTREGAS DE JUGUETES EN SEIS DÍAS
+
+`DhOl3XDFi9K` (21-dic, 4.236 · 0,94x) → `DhSyw7FFqWg` (23-dic, **7.372 · 1,63x**) → `DhahFtclkx-`
+(26-dic, 2.114 · 0,47x). **La tercera cae a menos de un tercio de la segunda.** Por la regla de saturación de
+este archivo, **la tercera no dice nada sobre su título.** MEDIDO, n=3.
+
+⚠️ **Y el orden NO es decaimiento monótono: la del medio es el techo de la semana.** Lo único común y
+descriptible: **las dos de arriba nombran a una persona concreta afectada y traen un recibo** (Micquel Huffman
+y los $480 devueltos; Anthonise Garth y los 54 chicos), **y la de abajo del trío es la entrega masiva sin
+persona.** Pero la que nombra persona Y recibo está también en el puesto 6. **Descripción, no criterio.**
+
+### 🚨 MEDIDO — LA SEMANA DE NAVIDAD NO ES LA EXPLICACIÓN, Y ESTO VA CONTRA LA LECTURA FÁCIL
+
+7 de las 17 piezas son de temática navideña o de regalos. Separadas:
+
+| grupo | n | visibles | mediana visible | ocultas |
+|---|---|---|---|---|
+| navideñas | 7 | 5 | **2.220 (0,49x)** | **2 de 7 (29%)** |
+| no navideñas | 10 | 4 | 2.045 (0,45x) | **6 de 10 (60%)** |
+
+🚨 **El grupo navideño rinde un poco MÁS y se oculta la mitad de seguido.** La hipótesis cómoda —"es la semana
+de Navidad"— **no se sostiene con los números de esta ventana: la caída está repartida, y si algo sostuvo la
+mediana fue el tema estacional.** MEDIDO. ⚠️ **Una ventana, y los dos grupos tienen n chico del lado visible
+(5 y 4): no se concluye más que "el tema no separa en esta ventana".**
+
+### MEDIDO — LAS CUATRO LÍNEAS EMOCIONALES: DUODÉCIMA CORRIDA, Y SIGUEN SIN SEPARAR
+
+- **Dato concreto en el título:** 7 de 9 visibles lo tienen — y **6 de 8 ocultas también.** No separa.
+- **Cierre en consecuencia** (no en dato de al lado): 5 de 9 visibles — y **5 de 8 ocultas.** No separa.
+- **Emoción en la primera oración:** presente en los dos lados, sin diferencia legible.
+- **Causa pegada a la reacción:** presente en los dos lados.
+
+**Duodécima corrida sin que estas cuatro líneas separen ganadoras de flops en esta cuenta.** Se anota el nulo,
+que es lo que hay, y no se escribe regla.
+
+### MEDIDO — EL LARGO: DECIMOQUINTA CORRIDA SIN SEPARAR
+
+Mediana de caracteres: visibles **136** · ocultas **161**. ⚠️ **Pero la relación no es monótona y eso lo
+deshace: los dos títulos MÁS CORTOS de la ventana son el peor visible** (`DhY5uB_FrCq`, 78 car, 824 likes) **y
+el séptimo** (`DhOH2qrtxLH`, 44 car, 1.910). **Corto no es bueno y largo no es malo en esta ventana.**
+**Decimoquinta corrida: el largo sigue retirado del reporte semanal.**
+
+### PIEZAS <24H, PARA MEDIR LA SEMANA QUE VIENE
+
+- `Dhd0AzhFhlT` (27-dic 20:43 · TIFFANY HADDISH · 3 slides · OCULTOS/10) — su fila de PRODUCED registra que
+  el v1 daba a entender una primera vuelta y se corrigió: **famoso + volver al lugar del origen.**
+- `DheODRgFn3D` (28-dic 00:30 · OLANDRIA · 3 slides · OCULTOS/8) — **casa a la madre.** El radar del 28-dic
+  descartó "Keyshia Ka'oir auto a la madre" por ser **el mismo molde que ésta**: si Olandria rinde, ese
+  descarte queda medido; si no, también.
+- `DhdEHjsy6mM` (27-dic 13:45 · cross-post de animación `HustlersNTheHoodTv` · OCULTOS/9 · **37.744
+  reproducciones**, 10s). Serie de reproducciones de los cross-posts: 26.658 → 44.746 → 275.114 → 63.012 →
+  **37.744.** Dato de composición del feed.
+
+### CHEQUEO DEL LOOP
+
+- ✅ 🚨 **EL AGUJERO DEL REGISTRO SE CIERRA DE GOLPE: de 11 de 17 sin fila (65%) a 3 de 17 (18%).**
+  Serie: 14/12 **5 de 12 (42%)** → 21/12 **11 de 17 (65%)** → 28/12 **3 de 17 (18%).** **Es la mejor
+  trazabilidad de la serie.** Buscado con evidencia y por HISTORIA: `Anthonise`/`Garth` · `Wheaton` · `Nasel` ·
+  `Chapala`/`Alberto` · `Ruby Johnson` · `Jayden`/`sickle` · `Jasmine`/`grease` · `Morant` · `Goodwin` ·
+  `DaBaby` · `Mia Ray` · `Parsons` · `Blacc Sam` · `Zahir` → **todas con fila de producción.**
+  **Las 3 sin fila:** `DhOH2qrtxLH` y `DhTo2SjSQSU` (las dos quotes de Nipsey — `KILL FEAR` y
+  `SUCCESS IS TO BE MEASURED` devuelven **0 filas**) y `DhLxA91EjNn` (`HARD BEING MARRIED` → **0 filas**:
+  el repackage más grande de la serie no tiene fila de producción).
+- 🚨 **LA COLA DE ENTREGADO-SIN-PUBLICAR SE MÁS QUE DUPLICA: de 4 piezas a 9.** Arrastradas del 21/12 y
+  todavía ausentes del feed: **GEORGE HARRELL** (15-dic, **13 días**, con cuatro correcciones encima) ·
+  **MOM HOUSE KEYS** (15-dic, 13 días) · **BRAYLON STALEY** (20-dic, 8 días). Nuevas: **BENDADONNN / MAMA
+  BEN** (24-dic) · **DEPUTY MARTIN SHIELDS JR / VIUDA KRISTIAN** (26-dic) · **BAYO OGUNLESI** (27-dic) ·
+  **BOOSIE** (27-dic) · **CHRISTMAS DINNER** (27-dic) · **CARTIER / PLUSH PALS** (28-dic). **KAI CENAT /
+  XBOX** no cuenta: su fila dice `DESCARTADO SOLO PARA IG`. **El posteo es manual, así que un atraso es
+  esperable; se anota el número y su crecimiento, no una causa.**
+- ⚠️ **Y seis de las nueve llevan la marca `ENTREGADO (SIN PROGRAMAR)`.** Dato de registro.
+- **Producción estable:** 17 piezas maduras, igual que el 21/12.
+- **LEARNINGS_EDITORIAL.md: 264.349 bytes, sin cambios. Correcto** — congelado por decisión del operador desde
+  el 28-ago. No se reporta como falla.
+- **Cero piezas de catálogo premium: séptima ventana seguida.**
+- **La medición de las 02:52Z del 21-dic sigue sin bloque propio en MEDICIONES** (su detalle quedó perdido);
+  el bloque semanal `CORRIDA 2026-12-21` **sí existe y se leyó esta corrida.**
+- **MELODY CLAY y KIRK FRANKLIN: NOVENA corrida sin resolver.** Siguen fuera de la ventana y sus shortCodes
+  nunca se anotaron.
+
+### PÁGINAS DE AFUERA — ver WATCHLIST.md para el detalle
+
+12 cuentas medidas. Lo que esta ventana cambia:
+
+- ✅ 🚨 **`theneighborhoodtalk`: EL PEDIDO DEL 21/12 SE CUMPLIÓ Y RESOLVIÓ LA LECTURA.** Grilla de **50** en vez
+  de 30 → **n=30 maduras** (20 con <24h). **6.032 (1,34x), ratio 8,8%.** 🚨 **Con n grande el ratio vuelve
+  cerca de su banda vieja (11,5 · 10,7 · 10,1 · **8,8%**) y el 15,4% del 21/12 queda explicado como n chico
+  (n=9): confirmado.** Y la mediana cae de 9.645 a 6.032 por la misma razón. **La regla de n chico se paga
+  por octava vez.** Techo `DhYa_0dn0xq` 71.724/3.167. Ratio máximo maduro `DhYek7CBFYl` **35,8% sobre 7.986
+  likes** — el mejor par "conteo alto + alcance" que le midió la lista, **pero sigue la mecánica de cebo ya
+  anotada: conteo alto ahí no implica texto cosechable.**
+- ✅ **`goodnews_movement`: 16.552 (3,67x), ratio **1,0%**, n=12 — el ratio más bajo de la lista por DÉCIMA
+  corrida seguida** (1,2 · 0,7 · 0,9 · 1,2 · 1 · 1,1 · 1,8 · 1,0 · 0,9 · **1,0%**). **Sigue siendo el rasgo
+  más reproducible de todo este archivo.** Alcance plano contra el 15.840 (+4,5%) con el n bajando de 20 a 12.
+- ✅ **`raphousetvclips` reproduce su ratio por segunda vez exacta (6,3% → 6,3%)**, y 🚨 **su ratio máximo
+  maduro `Dffr-SYRnA8` se confirma por CUARTA vez: 17,9 → 18,0 → 18,4 → **18,5%** (15.508 likes / 2.805 com).
+  Cuatro mediciones del mismo par: sigue siendo el dato de cosecha más confiable de la lista.**
+- ✅ **`rhtvgame.ing`: TERCERA mediana seguida casi idéntica — 4.702 → 4.897 → **4.858** (n=16/16/17).** Después
+  de siete lecturas que saltaban de 821 a 8.865, su alcance quedó descripto. Techo `Dgf3piuAr9v` **sigue
+  creciendo por quinta semana: 141.203 → 146.846 → 151.898 (+3,4%).**
+- 🚨 **`raphousetv`: la mediana rebota a 4.048 (0,90x) pero EL RATIO NO VUELVE. 3,3%**, contra 5,5% el 21/12 y
+  la banda de cinco ventanas en 6,0-6,2%. **Segunda ventana seguida fuera de esa banda, y ahora más lejos.**
+  **El POSIBLE SHIFT que el 21/12 dejó abierto recibe su segunda lectura y apunta en la misma dirección — pero
+  con n=13** (10 de 23 con <24h). **Hace falta una ventana con n grande antes de darlo por movido.**
+  **Sin semilla: strike 5.**
+- 🚨 **`rhtvsports` PIERDE la banda que la hacía la más predecible de la lista: 1.168 (0,26x)** contra seis
+  lecturas entre 2.121 y 1.597. **−27% contra la anterior, con n=17 igual que el 21/12: no es efecto de n.**
+  Ratio 3,7%.
+- ⚠️ **`rhtvstreams`: el perfil de ratio de ~4,5% que el 21/12 "empezaba a tener forma" NO se reproduce:
+  3,2%** (3,3 · 6,0 · 4,3 · 4,6 · **3,2%**). Mediana 3.387 (0,75x), n=16. **Su ratio vuelve a quedar sin
+  describir.**
+- ✅ **`rhtvmusic`: 8.207 (1,82x), ratio 5,2%, n=18. Vuelve a su banda vieja** (8.124 · 7.601 · 8.074) **y el
+  −17% del 21/12 no se sostiene: era la lectura suelta.**
+- ✅ 🚨 **`blacknews`: 236 (0,05x), TERCERA lectura seguida plana en el escalón más bajo** (242 · 258 · 236) **y
+  0 de 19 video: OCTAVA ventana seguida sin nada de video, única de la lista así.** Su ratio sigue bajando:
+  16,5 → 7,9 → 5,3 → **4,5%**, cuarta lectura de la caída.
+- **`becauseofthem`: 4.444 (0,99x), ratio 1,6%, n=20. SÉPTIMA ventana debajo de nuestra mediana — pero
+  prácticamente en la vara.** Techo nuevo, otra vez IMAGEN: `Dg-VjS7EqVa` 88.313/2.928.
+- **`rap.housetv`: 1.329 (0,29x), ratio 3,0%, n=11** (11 de 22 con <24h). **Séptima revisión sin semilla
+  propia. Decisión del operador.**
+- 🚨 **`raphousetvhq` RECIBE SU PRIMERA GRILLA PROPIA, que era lo pedido: 260 (0,06x), ratio 11,0%, n=9**
+  (12 de 21 con <24h). **El alcance más bajo de la lista junto con `blacknews`.** Su 41,1% con n=1 del 21/12
+  **no se sostiene: con n=9 el ratio baja a 11,0%.** **Octava confirmación de la regla de n chico.**
+- **Ninguna cuenta de la lista aportó semilla a PRODUCED esta ventana.**
+
+### COSTO DE LA CORRIDA
+
+4 corridas de `instagram-scraper`: feed propio `resultsLimit 20` (0,0074 CU) · **verificación de ocultas por
+ruta alternativa, 4 posts** (0,0023 CU) · watchlist 11 cuentas x20 (0,0293 CU) · `theneighborhoodtalk` x50
+(0,0244 CU). 3 de `cheerio-scraper` (dos de lectura de repo, una de escritura). 1 de `s-r/google-lens-ocr`
+(**5 tapas, ~2 centavos**). **Proxy estándar, nunca residencial.**
+
+✅ **CONFIRMADO POR CUARTA VEZ: `raw.githubusercontent.com` RESPONDE DESDE EL CONTENEDOR.** Los tres archivos
+(PRODUCED **1.106.449** · MEDICIONES **400.439** · WATCHLIST **56.573** bytes) bajados con `curl` en segundos y
+gratis. `api.github.com/repos/...` **sigue devolviendo 403 desde el contenedor** (probado contra siete nombres
+de repo) **y funciona desde un run con el token.** **LEER es `curl` a raw; ESCRIBIR necesita un run.**
+✅ **Y se reusó el hallazgo del 21/12: los datasets grandes se bajan con `curl` a la URL firmada de
+`output.dataset`** — los 5,8 MB de la watchlist nunca pasaron por el contexto.
+⚠️ **Nota de instrumento: `/user/repos` y `/installation/repositories` vuelven vacíos con este PAT fino.** El
+nombre del repo **no se descubre por la API**: está en el manual de producción. Se anota para no volver a
+probarlo.
